@@ -1,0 +1,54 @@
+# Welche Repositories in der Doku erscheinen – und in welcher Reihenfolge.
+#
+# Neue öffentliche Repositories werden automatisch gefunden und landen unter
+# "Weitere Projekte". Wer sie einsortieren möchte, trägt sie hier in eine Gruppe ein.
+
+owner: adblocker-1
+
+# Diese Repositories tauchen nicht in der Doku auf
+exclude:
+  - adblocker-1              # Profil-README
+  - adblocker-1.github.io    # diese Doku selbst
+
+other_title: Weitere Projekte
+
+groups:
+  - title: PRTG-Sensoren
+    icon: material-radar
+    description: >-
+      Fertige Custom-Sensoren für [Paessler PRTG](https://www.paessler.com/prtg),
+      geschrieben in PowerShell, mit sauberen Kanälen und sinnvollen Grenzwerten.
+    repos:
+      - name: Veeam-backup-PRTG
+        description: Job-Status und Repository-Auslastung für Veeam Backup & Replication.
+      - name: Veeam-Backup365-PRTG
+        description: Job-Status und Objektzahlen für Veeam Backup for Microsoft 365.
+      - name: Cove-Data-Protection-PRTG
+        description: Backup-Status, Fehler und Backup-Alter für N-able Cove Data Protection.
+      - name: MailStore-PRTG
+        description: Archivierungsprofile und Job-Status für MailStore Server.
+      - name: Sophos-Central-PRTG
+        description: Endpoints, Server und Mobilgeräte in Sophos Central, mit Health und Alerts.
+      - name: entra-Health-Check-PRTG
+        description: Geräteinventar, Compliance und Sync-Status für Microsoft Intune und Entra ID.
+      - name: HyperVReplicaHealth-PRTG
+        description: Replikationszustand aller virtuellen Maschinen unter Hyper-V.
+      - name: UnifiController-PRTG
+        description: UniFi-Geräte auf allen Plattformen, per API-Key oder lokalem Login.
+
+  - title: Admin-Tools
+    icon: material-tools
+    repos:
+      - name: Sophos-api-device-migration
+        description: Verschiebt Sophos-Central-Geräte mit wenigen Klicks zwischen Tenants.
+      - name: Sophos-Firewall-API-Documentation
+        description: Exportiert die Konfiguration einer Sophos Firewall nach Excel, JSON und XML.
+      - name: WipeOS
+        icon: material-harddisk-remove
+        description: Bootfähiger USB-Stick, der Datenträger sicher löscht und einen PDF-Löschbericht schreibt.
+
+  - title: Nebenprojekte
+    icon: material-tune-vertical
+    repos:
+      - name: FreeStream
+        description: Stream Deck und Wave Link für Linux.

@@ -1,0 +1,10 @@
+# Wird bei jedem Build neu erzeugt (scripts/sync_docs.py)
+docs/projekte/
+includes/
+.cache/
+
+# MkDocs-Ausgabe
+site/
+
+__pycache__/
+.venv/
