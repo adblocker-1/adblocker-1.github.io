@@ -1,0 +1,4672 @@
+
+<!doctype html>
+<html lang="de" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Dokumentation aller Projekte von adblocker-1 – PRTG-Sensoren, Admin-Tools und mehr.">
+      
+      
+        <meta name="author" content="adblocker-1">
+      
+      
+        <link rel="canonical" href="https://adblocker-1.github.io/projekte/entra-Health-Check-PRTG/">
+      
+      
+        <link rel="prev" href="../Sophos-Central-PRTG/SECURITY/">
+      
+      
+        <link rel="next" href="../HyperVReplicaHealth-PRTG/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>entra-Health-Check-PRTG - Adblocker – Dokumentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#entra-health-check-prtg" class="md-skip">
+          Zum Inhalt
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Kopfzeile">
+    <a href="../.." title="Adblocker – Dokumentation" class="md-header__button md-logo" aria-label="Adblocker – Dokumentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m19.07 4.93-1.41 1.41A8.01 8.01 0 0 1 20 12a8 8 0 0 1-8 8 8 8 0 0 1-8-8c0-4.08 3.05-7.44 7-7.93v2.02C8.16 6.57 6 9.03 6 12a6 6 0 0 0 6 6 6 6 0 0 0 6-6c0-1.66-.67-3.16-1.76-4.24l-1.41 1.41C15.55 9.9 16 10.9 16 12a4 4 0 0 1-4 4 4 4 0 0 1-4-4c0-1.86 1.28-3.41 3-3.86v2.14c-.6.35-1 .98-1 1.72a2 2 0 0 0 2 2 2 2 0 0 0 2-2c0-.74-.4-1.38-1-1.72V2h-1A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10c0-2.76-1.12-5.26-2.93-7.07"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Adblocker – Dokumentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              entra-Health-Check-PRTG
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="blue"  aria-label="Dunkles Design"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dunkles Design" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="blue"  aria-label="Helles Design"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Helles Design" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Suche" placeholder="Suche" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Suche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Zurücksetzen" aria-label="Zurücksetzen" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Suche wird initialisiert
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/adblocker-1" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    adblocker-1
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Hauptnavigation" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Start
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../Veeam-backup-PRTG/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  PRTG-Sensoren
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../Sophos-api-device-migration/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Admin-Tools
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../FreeStream/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Nebenprojekte
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Adblocker – Dokumentation" class="md-nav__button md-logo" aria-label="Adblocker – Dokumentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m19.07 4.93-1.41 1.41A8.01 8.01 0 0 1 20 12a8 8 0 0 1-8 8 8 8 0 0 1-8-8c0-4.08 3.05-7.44 7-7.93v2.02C8.16 6.57 6 9.03 6 12a6 6 0 0 0 6 6 6 6 0 0 0 6-6c0-1.66-.67-3.16-1.76-4.24l-1.41 1.41C15.55 9.9 16 10.9 16 12a4 4 0 0 1-4 4 4 4 0 0 1-4-4c0-1.86 1.28-3.41 3-3.86v2.14c-.6.35-1 .98-1 1.72a2 2 0 0 0 2 2 2 2 0 0 0 2-2c0-.74-.4-1.38-1-1.72V2h-1A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10c0-2.76-1.12-5.26-2.93-7.07"/></svg>
+
+    </a>
+    Adblocker – Dokumentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/adblocker-1" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    adblocker-1
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PRTG-Sensoren
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PRTG-Sensoren
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../Veeam-backup-PRTG/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Veeam-backup-PRTG
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Veeam-backup-PRTG
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Veeam-backup-PRTG/SECURITY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sicherheit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../Veeam-Backup365-PRTG/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Veeam-Backup365-PRTG
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Veeam-Backup365-PRTG
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../Cove-Data-Protection-PRTG/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cove-Data-Protection-PRTG
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cove-Data-Protection-PRTG
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../MailStore-PRTG/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MailStore-PRTG
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    MailStore-PRTG
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../Sophos-Central-PRTG/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sophos-Central-PRTG
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sophos-Central-PRTG
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Sophos-Central-PRTG/SECURITY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sicherheit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="./" class="md-nav__link md-nav__link--active">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    entra-Health-Check-PRTG
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    entra-Health-Check-PRTG
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../HyperVReplicaHealth-PRTG/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HyperVReplicaHealth-PRTG
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HyperVReplicaHealth-PRTG
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../UnifiController-PRTG/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UnifiController-PRTG
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    UnifiController-PRTG
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UnifiController-PRTG/CHANGELOG/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Admin-Tools
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Admin-Tools
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../Sophos-api-device-migration/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sophos-api-device-migration
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sophos-api-device-migration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Sophos-api-device-migration/CHANGELOG/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../Sophos-Firewall-API-Documentation/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sophos-Firewall-API-Documentation
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sophos-Firewall-API-Documentation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Sophos-Firewall-API-Documentation/CHANGELOG/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../WipeOS/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WipeOS
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    WipeOS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../WipeOS/buildroot/package/nwipe/LICENSE-NOTE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LICENSE-NOTE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../WipeOS/gui/fonts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fonts for the PDF report
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../WipeOS/gui/i18n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Translations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nebenprojekte
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nebenprojekte
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../FreeStream/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FreeStream
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    FreeStream
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_1_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1_2" id="__nav_4_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Release Notes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_4_1_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Release Notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.41.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.41.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.41.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.41.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.40.3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.40.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.40.2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.40.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.40.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.40.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.40.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.40.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.39.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.39.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.39.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.39.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.38.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.38.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.37.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.37.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.36.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.36.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.36.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.36.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.35.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.35.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.35.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.35.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.34.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.34.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.34.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.34.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.33.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.33.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.33.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.33.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.32.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.32.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.32.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.32.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.31.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.31.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.31.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.31.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.30.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.30.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.29.6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.29.6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.29.5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.29.5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.29.4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.29.4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.29.3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.29.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.29.2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.29.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.29.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.29.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.29.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.29.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.28.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.28.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.28.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.28.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.27.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.27.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.27.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.27.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.26.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.26.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.25.4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.25.4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.25.3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.25.3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.25.2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.25.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.25.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.25.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.25.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.25.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.24.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.24.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.23.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.23.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.22.1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.22.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.22.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.22.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.21.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.21.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.20.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.20.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.19.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.19.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.18.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.18.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.17.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.17.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.16.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.16.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.15.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.15.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.14.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.14.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.13.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.13.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.12.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.12.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.11.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.11.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.10.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.10.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.9.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.9.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.8.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.8.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.7.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.7.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/packaging/release-notes/v0.6.0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    v0.6.0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FreeStream/rust/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FreeStream in Rust
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#inhalt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inhalt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schnellstart" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schnellstart
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-was-der-sensor-macht" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Was der Sensor macht
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-voraussetzungen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Voraussetzungen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-einrichtung-im-überblick" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Einrichtung im Überblick
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Einrichtung im Überblick">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#schritt-1-app-registration-in-entra-id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 1: App Registration in Entra ID
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-2-skript-auf-der-probe-ablegen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 2: Skript auf der Probe ablegen
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Schritt 2: Skript auf der Probe ablegen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#executionpolicy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ExecutionPolicy
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-3-manuell-testen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 3: Manuell testen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schritt-4-sensor-in-prtg-anlegen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schritt 4: Sensor in PRTG anlegen
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-parameter-referenz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Parameter-Referenz
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-kanal-referenz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Kanal-Referenz
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-grenzwerte-anpassen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Grenzwerte anpassen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-stolperfallen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Stolperfallen
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Stolperfallen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#der-stale-kanalname-enthält-den-parameterwert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Der Stale-Kanalname enthält den Parameterwert
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#entra-connect-sync-age-erscheint-nur-bedingt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entra Connect Sync Age erscheint nur bedingt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kanalnamen-sind-bewusst-ohne-umlaute" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kanalnamen sind bewusst ohne Umlaute
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-sicherheitshinweise" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Sicherheitshinweise
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-performance-und-skalierung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Performance und Skalierung
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-getestete-szenarien" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Getestete Szenarien
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="entra-health-check-prtg">entra-Health-Check-PRTG<a class="headerlink" href="#entra-health-check-prtg" title="Permanent link">&para;</a></h1>
+<p><a class="md-button md-button--primary" href="https://github.com/adblocker-1/entra-Health-Check-PRTG"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg></span> Repository</a> <a class="md-button" href="https://github.com/adblocker-1/entra-Health-Check-PRTG/releases"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Releases</a> <a class="md-button" href="https://github.com/adblocker-1/entra-Health-Check-PRTG/issues"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 8h-2.81c-.45-.8-1.07-1.5-1.82-2L17 4.41 15.59 3l-2.17 2.17a6 6 0 0 0-2.83 0L8.41 3 7 4.41 8.62 6c-.75.5-1.36 1.21-1.81 2H4v2h2.09c-.06.33-.09.66-.09 1v1H4v2h2v1c0 .34.03.67.09 1H4v2h2.81A5.99 5.99 0 0 0 15 20.18c.91-.52 1.67-1.28 2.19-2.18H20v-2h-2.09c.06-.33.09-.66.09-1v-1h2v-2h-2v-1c0-.34-.03-.67-.09-1H20zm-4 7a4 4 0 0 1-4 4 4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4 4 4 0 0 1 4 4zm-2-5v2h-4v-2zm-4 4h4v2h-4z"/></svg></span> Issues</a></p>
+<p>PRTG <strong>EXE/Script Advanced</strong> Sensor für Microsoft <strong>Intune</strong> und <strong>Entra ID (Azure AD) Connect Sync</strong>.</p>
+<p>Ein einzelnes PowerShell-Skript, keine externen Module. Es fragt die Microsoft Graph API
+per OAuth2 Client Credentials ab und liefert 17–18 PRTG-Kanäle: Gerätezahlen nach
+Betriebssystem, Compliance-Status, Verschlüsselung, „stale“ Geräte ohne Check-in,
+hängende Management-States und das Alter des letzten Entra-Connect-Sync.</p>
+<p><img alt="Übersicht der Sensorkanäle in vier Gruppen: Geräte, Compliance, Verschlüsselung und Zustand, Entra Connect" src="docs/img/kanaele.svg" /></p>
+<hr />
+<h2 id="inhalt">Inhalt<a class="headerlink" href="#inhalt" title="Permanent link">&para;</a></h2>
+<ol>
+<li><a href="#schnellstart">Schnellstart</a></li>
+<li><a href="#1-was-der-sensor-macht">Was der Sensor macht</a></li>
+<li><a href="#2-voraussetzungen">Voraussetzungen</a></li>
+<li><a href="#3-einrichtung-im-überblick">Einrichtung im Überblick</a></li>
+<li><a href="#schritt-1-app-registration-in-entra-id">Schritt 1: App Registration in Entra ID</a></li>
+<li><a href="#schritt-2-skript-auf-der-probe-ablegen">Schritt 2: Skript auf der Probe ablegen</a></li>
+<li><a href="#schritt-3-manuell-testen">Schritt 3: Manuell testen</a></li>
+<li><a href="#schritt-4-sensor-in-prtg-anlegen">Schritt 4: Sensor in PRTG anlegen</a></li>
+<li><a href="#4-parameter-referenz">Parameter-Referenz</a></li>
+<li><a href="#5-kanal-referenz">Kanal-Referenz</a></li>
+<li><a href="#6-grenzwerte-anpassen">Grenzwerte anpassen</a></li>
+<li><a href="#7-stolperfallen">Stolperfallen</a></li>
+<li><a href="#8-troubleshooting">Troubleshooting</a></li>
+<li><a href="#9-sicherheitshinweise">Sicherheitshinweise</a></li>
+<li><a href="#10-performance-und-skalierung">Performance und Skalierung</a></li>
+<li><a href="#11-getestete-szenarien">Getestete Szenarien</a></li>
+</ol>
+<hr />
+<h2 id="schnellstart">Schnellstart<a class="headerlink" href="#schnellstart" title="Permanent link">&para;</a></h2>
+<ol>
+<li>App Registration in Entra ID anlegen, Application Permissions
+    <code>DeviceManagementManagedDevices.Read.All</code> + <code>Organization.Read.All</code> erteilen und
+    <strong>Admin Consent</strong> geben.</li>
+<li><code>Intune-EntraID-PRTG.ps1</code> auf der PRTG-Probe ablegen unter
+    <code>C:\Program Files (x86)\PRTG Network Monitor\Custom Sensors\EXEXML\</code></li>
+<li>Manuell testen:
+    <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">.\</span><span class="n">Intune-EntraID-PRTG</span><span class="p">.</span><span class="n">ps1</span> <span class="n">-AppId</span> <span class="s1">'&lt;client-id&gt;'</span> <span class="n">-TenantId</span> <span class="s1">'&lt;tenant-id&gt;'</span> <span class="n">-ClientSecret</span> <span class="s1">'&lt;secret&gt;'</span>
+</code></pre></div>
+    Erwartet wird eine einzelne Zeile, die mit <code>&lt;prtg&gt;</code> beginnt und mit <code>&lt;/prtg&gt;</code> endet.</li>
+<li>In PRTG einen Sensor <strong>EXE/Script Advanced</strong> anlegen, das Skript auswählen und
+    die Parameter setzen.</li>
+</ol>
+<p>Die ausführliche Fassung steht weiter unten ab <a href="#3-einrichtung-im-überblick">Einrichtung im Überblick</a>.</p>
+<hr />
+<h2 id="1-was-der-sensor-macht">1. Was der Sensor macht<a class="headerlink" href="#1-was-der-sensor-macht" title="Permanent link">&para;</a></h2>
+<p>Das Skript holt sich per <strong>OAuth2 Client Credentials</strong> ein Graph-Token und fragt
+damit zwei Endpunkte ab:</p>
+<p><img alt="Datenfluss: Die PRTG-Probe startet das Skript, das sich bei Entra ID ein Token holt und damit zwei Graph-Endpunkte abfragt; zurück kommt eine Zeile PRTG-XML auf stdout" src="docs/img/datenfluss.svg" /></p>
+<table>
+<thead>
+<tr>
+<th>Endpunkt</th>
+<th>Wofür</th>
+<th>Berechtigung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/v1.0/deviceManagement/managedDevices</code></td>
+<td>Alle Intune-Geräte, mit Paging über <code>@odata.nextLink</code></td>
+<td><code>DeviceManagementManagedDevices.Read.All</code></td>
+</tr>
+<tr>
+<td><code>/v1.0/organization</code></td>
+<td><code>onPremisesSyncEnabled</code> und <code>onPremisesLastSyncDateTime</code></td>
+<td><code>Organization.Read.All</code> (optional)</td>
+</tr>
+</tbody>
+</table>
+<p>Daraus werden Zählkanäle gebildet. Es werden <strong>keine Gerätedaten gespeichert oder
+ausgegeben</strong> – nur aggregierte Zahlen. Die XML-Ausgabe bleibt dadurch auch bei
+5.000 Geräten bei rund 2 KB.</p>
+<p>Ausgegeben wird eine einzige Zeile reines PRTG-XML auf stdout, ohne XML-Prolog:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">&lt;prtg&gt;&lt;result&gt;&lt;channel&gt;</span>Devices<span class="w"> </span>Total<span class="nt">&lt;/channel&gt;&lt;value&gt;</span>6<span class="nt">&lt;/value&gt;&lt;unit&gt;</span>Count<span class="nt">&lt;/unit&gt;&lt;/result&gt;</span>…<span class="nt">&lt;text&gt;</span>6<span class="w"> </span>Geraete,<span class="w"> </span>1<span class="w"> </span>non-compliant,<span class="w"> </span>2<span class="w"> </span>stale<span class="nt">&lt;/text&gt;&lt;/prtg&gt;</span>
+</code></pre></div>
+<hr />
+<h2 id="2-voraussetzungen">2. Voraussetzungen<a class="headerlink" href="#2-voraussetzungen" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PRTG</strong></td>
+<td>Beliebige aktuelle Version mit Sensortyp <em>EXE/Script Advanced</em></td>
+</tr>
+<tr>
+<td><strong>Probe</strong></td>
+<td>Windows mit Windows PowerShell 5.1 (Standard) oder PowerShell 7</td>
+</tr>
+<tr>
+<td><strong>Netzwerk</strong></td>
+<td>Ausgehend HTTPS (443) von der Probe zu <code>login.microsoftonline.com</code> und <code>graph.microsoft.com</code></td>
+</tr>
+<tr>
+<td><strong>Lizenz</strong></td>
+<td>Intune-Lizenzierung im Tenant; für den Sync-Teil ein konfigurierter Entra Connect (optional)</td>
+</tr>
+<tr>
+<td><strong>Module</strong></td>
+<td>Keine. Das Skript nutzt nur Bordmittel (<code>Invoke-RestMethod</code>).</td>
+</tr>
+</tbody>
+</table>
+<p>Das Skript erzwingt selbst <strong>TLS 1.2</strong>, damit es auch auf Server 2012 R2 / 2016
+gegen <code>login.microsoftonline.com</code> funktioniert.</p>
+<hr />
+<h2 id="3-einrichtung-im-überblick">3. Einrichtung im Überblick<a class="headerlink" href="#3-einrichtung-im-überblick" title="Permanent link">&para;</a></h2>
+<p><img alt="Einrichtung in vier Schritten: App Registration, Skript ablegen, manuell testen, Sensor anlegen. Die drei Werte AppId, TenantId und ClientSecret aus Schritt 1 werden in Schritt 3 und 4 wieder gebraucht" src="docs/img/einrichtung.svg" /></p>
+<p>Die drei Werte aus Schritt 1 sind genau das, was in Schritt 3 und 4 wieder
+eingetragen wird. Das Client Secret ist <strong>nach dem Anlegen nie wieder einsehbar</strong> –
+sofort notieren.</p>
+<h3 id="schritt-1-app-registration-in-entra-id">Schritt 1: App Registration in Entra ID<a class="headerlink" href="#schritt-1-app-registration-in-entra-id" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p><a href="https://entra.microsoft.com">Entra Admin Center</a> öffnen →
+    <strong>Identity</strong> → <strong>Applications</strong> → <strong>App registrations</strong> → <strong>New registration</strong></p>
+</li>
+<li>
+<p>Name vergeben, z. B. <code>PRTG-Intune-HealthCheck</code>.
+    <em>Supported account types</em>: <strong>Single tenant</strong>. Keine Redirect URI nötig.</p>
+</li>
+<li>
+<p>Auf der Übersichtsseite notieren:</p>
+<ul>
+<li><strong>Application (client) ID</strong> → später <code>-AppId</code></li>
+<li><strong>Directory (tenant) ID</strong> → später <code>-TenantId</code></li>
+</ul>
+</li>
+<li>
+<p><strong>Certificates &amp; secrets</strong> → <strong>New client secret</strong> → Laufzeit wählen →
+    <strong>Value</strong> sofort kopieren → später <code>-ClientSecret</code>.</p>
+<blockquote>
+<p>Ablaufdatum notieren und eine Wiedervorlage setzen. Läuft das Secret ab,
+geht der Sensor mit <code>AADSTS7000215</code> auf Fehler.</p>
+</blockquote>
+</li>
+<li>
+<p><strong>API permissions</strong> → <strong>Add a permission</strong> → <strong>Microsoft Graph</strong> →
+    <strong>Application permissions</strong> (nicht <em>Delegated</em>!) → folgende setzen:</p>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Wofür</th>
+<th>Pflicht</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DeviceManagementManagedDevices.Read.All</code></td>
+<td>Intune-Geräte</td>
+<td>ja</td>
+</tr>
+<tr>
+<td><code>Organization.Read.All</code></td>
+<td>Entra-Connect-Sync-Status</td>
+<td>optional</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><strong>Wichtig:</strong> auf <strong>Grant admin consent for \<Tenant></strong> klicken.
+    Ohne Admin Consent liefert Graph <code>403 Forbidden</code>.</p>
+</li>
+</ol>
+<blockquote>
+<p><code>Directory.Read.All</code> funktioniert alternativ zu <code>Organization.Read.All</code>,
+ist aber deutlich weitreichender. Nimm die kleinere Berechtigung.</p>
+</blockquote>
+<p>Fehlt <code>Organization.Read.All</code>, läuft der Geräteteil trotzdem sauber durch –
+der Sensor bleibt grün und schreibt den Grund in die Sensor-Meldung
+(<code>Sync-Status nicht lesbar: …</code>).</p>
+<h3 id="schritt-2-skript-auf-der-probe-ablegen">Schritt 2: Skript auf der Probe ablegen<a class="headerlink" href="#schritt-2-skript-auf-der-probe-ablegen" title="Permanent link">&para;</a></h3>
+<p>Das Skript gehört auf <strong>jede Probe</strong>, die den Sensor ausführen soll, in:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>C:\Program Files (x86)\PRTG Network Monitor\Custom Sensors\EXEXML\
+</code></pre></div>
+<p>Der Dateiname <code>Intune-EntraID-PRTG.ps1</code> taucht danach im Sensor-Dropdown auf.</p>
+<h4 id="executionpolicy">ExecutionPolicy<a class="headerlink" href="#executionpolicy" title="Permanent link">&para;</a></h4>
+<p>Das ist die häufigste Fehlerquelle. PRTG startet das Skript über <code>powershell.exe</code>,
+und je nach Probe-Architektur ist das der 64-Bit- <strong>oder</strong> der 32-Bit-Host.
+Setze die Policy daher in <strong>beiden</strong>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c"># 64-Bit</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nb">Set-ExecutionPolicy</span> <span class="n">-ExecutionPolicy</span> <span class="n">RemoteSigned</span> <span class="n">-Scope</span> <span class="n">LocalMachine</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="c"># 32-Bit (aus einer 64-Bit-Konsole heraus starten)</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="p">&amp;</span> <span class="s2">"$env:WINDIR\SysWOW64\WindowsPowerShell\v1.0\powershell.exe"</span> <span class="p">`</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="n">-Command</span> <span class="s2">"Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine"</span>
+</code></pre></div>
+<p>Kam die Datei per Download oder E-Mail, hat sie eventuell die
+Mark-of-the-Web-Markierung und wird trotz <code>RemoteSigned</code> blockiert:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nb">Unblock-File</span> <span class="s1">'C:\Program Files (x86)\PRTG Network Monitor\Custom Sensors\EXEXML\Intune-EntraID-PRTG.ps1'</span>
+</code></pre></div>
+<h3 id="schritt-3-manuell-testen">Schritt 3: Manuell testen<a class="headerlink" href="#schritt-3-manuell-testen" title="Permanent link">&para;</a></h3>
+<p><strong>Immer zuerst von Hand auf der Probe testen</strong>, bevor du den Sensor anlegst.
+Das spart die Fehlersuche im PRTG-Log.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nb">cd </span><span class="s1">'C:\Program Files (x86)\PRTG Network Monitor\Custom Sensors\EXEXML'</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="p">.\</span><span class="n">Intune-EntraID-PRTG</span><span class="p">.</span><span class="n">ps1</span> <span class="n">-AppId</span> <span class="s1">'&lt;client-id&gt;'</span> <span class="n">-TenantId</span> <span class="s1">'&lt;tenant-id&gt;'</span> <span class="n">-ClientSecret</span> <span class="s1">'&lt;secret&gt;'</span>
+</code></pre></div>
+<p><strong>Gut</strong> sieht so aus – eine einzige Zeile, beginnend mit <code>&lt;prtg&gt;</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nt">&lt;prtg&gt;&lt;result&gt;&lt;channel&gt;</span>Devices<span class="w"> </span>Total<span class="nt">&lt;/channel&gt;&lt;value&gt;</span>6<span class="nt">&lt;/value&gt;&lt;unit&gt;</span>Count<span class="nt">&lt;/unit&gt;&lt;/result&gt;</span>…<span class="nt">&lt;/prtg&gt;</span>
+</code></pre></div>
+<p><strong>Schlecht</strong> ist alles andere, insbesondere:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nt">&lt;prtg&gt;&lt;error&gt;</span>1<span class="nt">&lt;/error&gt;&lt;text&gt;</span>Token-Abruf<span class="w"> </span>fehlgeschlagen:<span class="w"> </span>…<span class="nt">&lt;/text&gt;&lt;/prtg&gt;</span>
+</code></pre></div>
+<p>Das ist kein Absturz, sondern die geordnete Fehlermeldung des Skripts.
+Der Text nennt den Grund – siehe <a href="#8-troubleshooting">Troubleshooting</a>.</p>
+<p>Zum Gegenprüfen, ob die Ausgabe wirklich wohlgeformtes XML ist:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nv">$o</span> <span class="p">=</span> <span class="p">.\</span><span class="n">Intune-EntraID-PRTG</span><span class="p">.</span><span class="n">ps1</span> <span class="n">-AppId</span> <span class="s1">'&lt;id&gt;'</span> <span class="n">-TenantId</span> <span class="s1">'&lt;tid&gt;'</span> <span class="n">-ClientSecret</span> <span class="s1">'&lt;secret&gt;'</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="no">[xml]</span><span class="nv">$x</span> <span class="p">=</span> <span class="nv">$o</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="nv">$x</span><span class="p">.</span><span class="n">prtg</span><span class="p">.</span><span class="n">result</span> <span class="p">|</span> <span class="nb">Format-Table</span> <span class="n">channel</span><span class="p">,</span> <span class="n">value</span> <span class="n">-AutoSize</span>
+</code></pre></div>
+<h3 id="schritt-4-sensor-in-prtg-anlegen">Schritt 4: Sensor in PRTG anlegen<a class="headerlink" href="#schritt-4-sensor-in-prtg-anlegen" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Gerät wählen (sinnvoll: ein Gerät <code>Microsoft 365</code> / <code>Cloud</code>, nicht die Probe selbst)</p>
+</li>
+<li>
+<p><strong>Add Sensor</strong> → nach <code>EXE/Script Advanced</code> suchen</p>
+</li>
+<li>
+<p>Einstellungen:</p>
+<table>
+<thead>
+<tr>
+<th>Feld</th>
+<th>Wert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>EXE/Script</strong></td>
+<td><code>Intune-EntraID-PRTG.ps1</code></td>
+</tr>
+<tr>
+<td><strong>Parameters</strong></td>
+<td>siehe unten</td>
+</tr>
+<tr>
+<td><strong>Environment</strong></td>
+<td><em>Default</em></td>
+</tr>
+<tr>
+<td><strong>Security Context</strong></td>
+<td><em>Use security context of probe service</em></td>
+</tr>
+<tr>
+<td><strong>Mutex Name</strong></td>
+<td>z. B. <code>GraphApi</code> – serialisiert mehrere Graph-Sensoren</td>
+</tr>
+<tr>
+<td><strong>Timeout (Sec.)</strong></td>
+<td><code>120</code> (Default 60 reicht bei großen Tenants nicht)</td>
+</tr>
+<tr>
+<td><strong>Scanning Interval</strong></td>
+<td><code>15 Minuten</code> oder größer</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>Die Parameter konkret – <strong>Werte in Anführungszeichen</strong> setzen, das Secret
+    enthält häufig Sonderzeichen:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>-AppId "11111111-2222-3333-4444-555555555555" -TenantId "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee" -ClientSecret "abc~1DEF..."
+</code></pre></div>
+<p>Optional zusätzlich:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>-StaleDeviceDays 30 -StaleDeviceWarnCount 10 -MaxSyncLagHours 3
+</code></pre></div>
+</li>
+</ol>
+<blockquote>
+<p><strong>Intervall:</strong> Die Daten ändern sich langsam, und jeder Lauf zieht <strong>alle</strong>
+Geräte durch Graph. Unter 15 Minuten bringt keinen Mehrwert, kostet aber
+Laufzeit und Graph-Requests. 30 oder 60 Minuten sind bei großen Tenants
+die bessere Wahl.</p>
+</blockquote>
+<hr />
+<h2 id="4-parameter-referenz">4. Parameter-Referenz<a class="headerlink" href="#4-parameter-referenz" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Pflicht</th>
+<th>Default</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-AppId</code></td>
+<td>ja</td>
+<td>–</td>
+<td>Application (Client) ID der App Registration</td>
+</tr>
+<tr>
+<td><code>-TenantId</code></td>
+<td>ja</td>
+<td>–</td>
+<td>Directory (Tenant) ID</td>
+</tr>
+<tr>
+<td><code>-ClientSecret</code></td>
+<td>ja</td>
+<td>–</td>
+<td>Client Secret <strong>Value</strong> (nicht die Secret-ID!)</td>
+</tr>
+<tr>
+<td><code>-StaleDeviceDays</code></td>
+<td>nein</td>
+<td><code>30</code></td>
+<td>Ab wie vielen Tagen ohne Check-in ein Gerät als <em>stale</em> gilt</td>
+</tr>
+<tr>
+<td><code>-StaleDeviceWarnCount</code></td>
+<td>nein</td>
+<td><code>10</code></td>
+<td>Ab wie vielen stale Devices der Kanal auf Warnung geht</td>
+</tr>
+<tr>
+<td><code>-MaxSyncLagHours</code></td>
+<td>nein</td>
+<td><code>3</code></td>
+<td>Ab welchem Alter des letzten Entra-Connect-Sync gewarnt wird</td>
+</tr>
+<tr>
+<td><code>-GraphBaseUri</code></td>
+<td>nein</td>
+<td><code>https://graph.microsoft.com</code></td>
+<td>Nur für Sondertenants (US Gov, China) anzupassen</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="5-kanal-referenz">5. Kanal-Referenz<a class="headerlink" href="#5-kanal-referenz" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Kanal</th>
+<th>Bedeutung</th>
+<th>Default-Grenzwert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Devices Total</code></td>
+<td>Alle Intune managed devices</td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>Devices Windows</code> / <code>macOS</code> / <code>iOS</code> / <code>Android</code> / <code>Other OS</code></td>
+<td>Aufschlüsselung nach <code>operatingSystem</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>Compliant</code></td>
+<td><code>complianceState = compliant</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>Non-Compliant</code></td>
+<td><code>complianceState = noncompliant</code></td>
+<td><strong>Warnung ab &gt; 0</strong></td>
+</tr>
+<tr>
+<td><code>In Grace Period</code></td>
+<td>Noch in der Compliance-Karenzzeit</td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>Compliance Error</code></td>
+<td><code>error</code> oder <code>conflict</code></td>
+<td><strong>Warnung ab &gt; 0</strong></td>
+</tr>
+<tr>
+<td><code>Compliance Unknown</code></td>
+<td><code>unknown</code> – meist Geräte, die sich nie gemeldet haben</td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>Encrypted</code></td>
+<td><code>isEncrypted = true</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>Not Encrypted</code></td>
+<td><code>isEncrypted = false</code></td>
+<td><strong>Warnung ab &gt; 0</strong></td>
+</tr>
+<tr>
+<td><code>Stale (&gt;N d no check-in)</code></td>
+<td><code>lastSyncDateTime</code> älter als N Tage <strong>oder</strong> nie gesetzt</td>
+<td>Warnung ab <code>StaleDeviceWarnCount</code></td>
+</tr>
+<tr>
+<td><code>Management State managed</code></td>
+<td>Sauber verwaltete Geräte</td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>Management State stuck</code></td>
+<td><code>retirePending</code>, <code>retireFailed</code>, <code>wipePending</code>, <code>wipeFailed</code>, <code>unhealthy</code>, <code>deletePending</code>, <code>retireIssued</code>, <code>wipeIssued</code></td>
+<td><strong>Warnung ab &gt; 0</strong></td>
+</tr>
+<tr>
+<td><code>Entra Connect Enabled</code></td>
+<td><code>1</code> = Hybrid-Tenant, <code>0</code> = Cloud-only oder nicht lesbar</td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>Entra Connect Sync Age</code></td>
+<td>Alter des letzten Sync <strong>in Minuten</strong></td>
+<td>Warnung ab <code>MaxSyncLagHours × 60</code></td>
+</tr>
+</tbody>
+</table>
+<p>Hinweise zur Interpretation:</p>
+<ul>
+<li><strong><code>Stale</code> zählt <code>lastSyncDateTime</code>, nicht das Enrollment-Datum.</strong> Ein vor zwei
+    Jahren eingerolltes, aber täglich eincheckendes Gerät ist gesund und zählt nicht.</li>
+<li><strong><code>Encrypted</code> + <code>Not Encrypted</code> ergibt nicht zwangsläufig <code>Devices Total</code>.</strong>
+    Bei Geräten, für die Intune kein <code>isEncrypted</code> liefert (häufig bei iOS/Android),
+    ist der Wert <code>null</code> und wird in keinem der beiden Kanäle gezählt. Das ist
+    erwartetes Verhalten, kein Zählfehler.</li>
+<li><strong><code>Other OS</code></strong> ist die Restmenge (<code>Total</code> minus die vier bekannten Gruppen) und
+    enthält z. B. Linux, ChromeOS oder Geräte ohne gesetztes <code>operatingSystem</code>.</li>
+</ul>
+<hr />
+<h2 id="6-grenzwerte-anpassen">6. Grenzwerte anpassen<a class="headerlink" href="#6-grenzwerte-anpassen" title="Permanent link">&para;</a></h2>
+<p>Das Skript setzt nur sinnvolle Startwerte. <strong>Ändere Limits nach dem ersten Lauf
+direkt in PRTG</strong> (Kanal → <em>Edit</em> → <em>Limits</em>), nicht im Skript – so bleiben sie
+bei einem Skript-Update erhalten.</p>
+<p>Typische Anpassung: <code>Non-Compliant</code> mit Warnung ab <code>&gt; 0</code> ist in größeren
+Umgebungen zu streng. Realistischer ist ein Schwellwert relativ zur Flottengröße,
+z. B. Warnung ab 5 % der Geräte.</p>
+<hr />
+<h2 id="7-stolperfallen">7. Stolperfallen<a class="headerlink" href="#7-stolperfallen" title="Permanent link">&para;</a></h2>
+<h3 id="der-stale-kanalname-enthält-den-parameterwert">Der <code>Stale</code>-Kanalname enthält den Parameterwert<a class="headerlink" href="#der-stale-kanalname-enthält-den-parameterwert" title="Permanent link">&para;</a></h3>
+<p>Der Kanal heißt <code>Stale (&gt;30 d no check-in)</code>. Änderst du später
+<code>-StaleDeviceDays</code> auf z. B. 14, heißt der Kanal <code>Stale (&gt;14 d no check-in)</code> –
+und <strong>PRTG legt einen neuen Kanal an</strong>. Der alte bleibt mit seiner Historie
+bestehen, bekommt aber keine Daten mehr.</p>
+<p>Willst du den Wert ändern und die Historie behalten, ist das nicht möglich;
+entscheide dich möglichst vor dem Produktivstart für einen Wert.</p>
+<h3 id="entra-connect-sync-age-erscheint-nur-bedingt"><code>Entra Connect Sync Age</code> erscheint nur bedingt<a class="headerlink" href="#entra-connect-sync-age-erscheint-nur-bedingt" title="Permanent link">&para;</a></h3>
+<p>Der Kanal wird nur ausgegeben, wenn <code>onPremisesSyncEnabled = true</code> <strong>und</strong> ein
+Zeitstempel geliefert wird. PRTG legt Kanäle beim <strong>ersten</strong> Scan an.</p>
+<ul>
+<li>Ist der Tenant beim ersten Scan Cloud-only, fehlt der Kanal dauerhaft. Kommt
+    später ein Entra Connect dazu, erscheint er beim nächsten Scan automatisch.</li>
+<li>Fällt der Sync-Status später weg (z. B. Rechte entzogen), zeigt PRTG den
+    Kanal weiter an, aber ohne neue Werte.</li>
+</ul>
+<p><code>Entra Connect Enabled</code> ist deshalb der verlässliche Kanal, um zu sehen,
+ob überhaupt ein Hybrid-Sync erkannt wird.</p>
+<h3 id="kanalnamen-sind-bewusst-ohne-umlaute">Kanalnamen sind bewusst ohne Umlaute<a class="headerlink" href="#kanalnamen-sind-bewusst-ohne-umlaute" title="Permanent link">&para;</a></h3>
+<p>Die Konsolen-Codepage beim Aufruf durch die Probe kann sonst kaputte Zeichen
+erzeugen. <strong>Das Skript ist reines ASCII – bitte beim Bearbeiten so lassen.</strong>
+(Diese Dokumentation hier ist UTF-8 und darf Umlaute haben.)</p>
+<hr />
+<h2 id="8-troubleshooting">8. Troubleshooting<a class="headerlink" href="#8-troubleshooting" title="Permanent link">&para;</a></h2>
+<p>Der Sensor fällt fast nie mit „premature end of data“ aus: bei Fehlern gibt das
+Skript bewusst gültiges Fehler-XML aus und beendet sich mit Exit-Code 0, damit
+<strong>PRTG die Klartext-Meldung anzeigt</strong>. Die Meldung steht im Sensor unter
+<em>Last Message</em>.</p>
+<table>
+<thead>
+<tr>
+<th>Meldung / Symptom</th>
+<th>Ursache</th>
+<th>Lösung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Token-Abruf fehlgeschlagen: … AADSTS7000215</code></td>
+<td>Client Secret falsch oder abgelaufen</td>
+<td>Neues Secret erzeugen, Sensor-Parameter aktualisieren</td>
+</tr>
+<tr>
+<td><code>Token-Abruf fehlgeschlagen: … AADSTS700016</code></td>
+<td><code>AppId</code> falsch oder App im falschen Tenant</td>
+<td>Client-ID und Tenant-ID prüfen</td>
+</tr>
+<tr>
+<td><code>Token-Abruf fehlgeschlagen: … AADSTS90002</code></td>
+<td><code>TenantId</code> existiert nicht</td>
+<td>Directory (Tenant) ID prüfen</td>
+</tr>
+<tr>
+<td><code>Graph-Abfrage fehlgeschlagen (403)</code> auf <code>managedDevices</code></td>
+<td><code>DeviceManagementManagedDevices.Read.All</code> fehlt oder kein Admin Consent</td>
+<td>Permission als <strong>Application permission</strong> setzen + Admin Consent</td>
+</tr>
+<tr>
+<td><code>Sync-Status nicht lesbar: … (403)</code></td>
+<td><code>Organization.Read.All</code> fehlt</td>
+<td>Permission ergänzen – oder ignorieren, der Rest funktioniert</td>
+</tr>
+<tr>
+<td><code>Kein Entra Connect (Cloud-only Tenant).</code></td>
+<td>Kein Fehler</td>
+<td>Tenant hat keinen Hybrid-Sync; Meldung ist rein informativ</td>
+</tr>
+<tr>
+<td>Sensor: <em>Script not found</em></td>
+<td>Skript liegt nicht im EXEXML-Ordner der <strong>ausführenden</strong> Probe</td>
+<td>Datei auf die richtige Probe kopieren</td>
+</tr>
+<tr>
+<td>Sensor: <em>… is not digitally signed</em> / <em>cannot be loaded</em></td>
+<td>ExecutionPolicy oder Mark-of-the-Web</td>
+<td><code>Set-ExecutionPolicy RemoteSigned</code> in 64- <strong>und</strong> 32-Bit, <code>Unblock-File</code></td>
+</tr>
+<tr>
+<td>Sensor: <em>Premature end of data</em> / <em>XML parse error</em></td>
+<td>Meist doch ein Fehler außerhalb des Skripts (Profil-Skript schreibt nach stdout)</td>
+<td>Skript manuell auf der Probe testen; <code>-NoProfile</code> verwenden</td>
+</tr>
+<tr>
+<td>Sensor: <em>Timeout</em></td>
+<td>Großer Tenant, Lauf dauert länger als der Timeout</td>
+<td>Timeout auf 120–300 s erhöhen, Intervall vergrößern</td>
+</tr>
+<tr>
+<td><code>Paging-Abbruch nach 200 Seiten</code></td>
+<td>Mehr als 200 Graph-Seiten</td>
+<td>Sollte bei <code>$top=1000</code> erst jenseits 200.000 Geräten auftreten</td>
+</tr>
+</tbody>
+</table>
+<p>Bei <code>429</code>/<code>503</code> (Graph-Throttling) wiederholt das Skript die Abfrage
+automatisch bis zu dreimal mit steigender Wartezeit (2 s, 4 s, 6 s). Häufen sich
+Timeouts, ist meist das Scan-Intervall zu kurz.</p>
+<hr />
+<h2 id="9-sicherheitshinweise">9. Sicherheitshinweise<a class="headerlink" href="#9-sicherheitshinweise" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Das Client Secret wird als Kommandozeilen-Parameter übergeben.</strong> Es ist damit
+    während der Laufzeit in der Prozessliste der Probe sichtbar und liegt in der
+    PRTG-Konfiguration. Behandle die PRTG-Installation entsprechend als
+    schützenswert und beschränke den Zugriff auf die Sensor-Einstellungen.</li>
+<li>Nutze <strong>nur die beiden Read-Berechtigungen</strong> oben. Die App braucht keinerlei
+    Schreibrechte – weder auf Geräte noch auf das Verzeichnis.</li>
+<li>Lege für den Sensor eine <strong>eigene App Registration</strong> an, statt eine bestehende
+    mitzubenutzen. So lässt sich der Zugang isoliert widerrufen.</li>
+<li>Setze eine <strong>Wiedervorlage vor dem Ablauf des Secrets</strong>. Alternativ lässt sich
+    die App auf Zertifikats-Authentifizierung umstellen; das Skript unterstützt
+    aktuell nur Client Secrets.</li>
+<li>Der Sensor liest ausschließlich und gibt <strong>keine Geräte-, Benutzer- oder
+    Standortdaten</strong> aus – nur aggregierte Zahlen.</li>
+</ul>
+<hr />
+<h2 id="10-performance-und-skalierung">10. Performance und Skalierung<a class="headerlink" href="#10-performance-und-skalierung" title="Permanent link">&para;</a></h2>
+<p>Das Skript ist auf große Tenants ausgelegt:</p>
+<ul>
+<li><strong><code>$select</code></strong> holt nur die acht tatsächlich benötigten Felder statt des vollen
+    Geräteobjekts – das reduziert die Payload erheblich.</li>
+<li><strong><code>$top=1000</code></strong> hält die Seitenzahl klein.</li>
+<li><strong>Paging</strong> über <code>@odata.nextLink</code> ist implementiert; ohne das fehlten ab
+    dem 1001. Gerät schlicht alle weiteren.</li>
+<li><strong>Retry</strong> bei <code>429</code>/<code>503</code> mit steigender Wartezeit.</li>
+</ul>
+<p>Gemessen mit gemockter Graph-API (also ohne Netzwerk-Latenz), PowerShell 7.4:</p>
+<table>
+<thead>
+<tr>
+<th>Geräte</th>
+<th>Graph-Seiten</th>
+<th>Reine Verarbeitungszeit</th>
+<th>XML-Ausgabe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6</td>
+<td>2</td>
+<td>&lt; 0,1 s</td>
+<td>~2,2 KB</td>
+</tr>
+<tr>
+<td>5.000</td>
+<td>5</td>
+<td>~2,3 s</td>
+<td>~2,0 KB</td>
+</tr>
+</tbody>
+</table>
+<p>Die reale Laufzeit wird von der Graph-Latenz dominiert, nicht von der
+Verarbeitung. Rechne pro 1.000 Geräten grob mit einem zusätzlichen
+Graph-Roundtrip. Bei mehr als ca. 5.000 Geräten den Sensor-Timeout auf
+120–300 Sekunden setzen und das Intervall auf 30–60 Minuten.</p>
+<p>Die XML-Ausgabe wächst <strong>nicht</strong> mit der Gerätezahl, da nur aggregiert wird.</p>
+<hr />
+<h2 id="11-getestete-szenarien">11. Getestete Szenarien<a class="headerlink" href="#11-getestete-szenarien" title="Permanent link">&para;</a></h2>
+<p>Der Sensor wurde gegen eine gemockte Graph-API in folgenden Fällen geprüft –
+in allen Fällen war die Ausgabe wohlgeformtes XML mit Exit-Code 0:</p>
+<table>
+<thead>
+<tr>
+<th>Szenario</th>
+<th>Ergebnis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normalfall, gemischte Flotte über 2 Seiten</td>
+<td>18 Kanäle, Zählungen korrekt</td>
+</tr>
+<tr>
+<td>Paging über 5 Seiten / 5.000 Geräte</td>
+<td><code>Devices Total = 5000</code></td>
+</tr>
+<tr>
+<td>Tenant ohne Geräte</td>
+<td>Alle Kanäle <code>0</code>, kein Fehler</td>
+</tr>
+<tr>
+<td>Cloud-only Tenant</td>
+<td><code>Entra Connect Enabled = 0</code>, Sync-Age-Kanal entfällt, Hinweistext gesetzt</td>
+</tr>
+<tr>
+<td><code>Organization.Read.All</code> fehlt (403)</td>
+<td>Geräteteil vollständig, Sync-Fehler nur als Text</td>
+</tr>
+<tr>
+<td>Ungültiges Secret (401)</td>
+<td>Sauberes <code>&lt;error&gt;1&lt;/error&gt;</code> mit Klartextmeldung</td>
+</tr>
+<tr>
+<td>Gerät ohne <code>lastSyncDateTime</code> (<code>0001-01-01</code>)</td>
+<td>Korrekt als <em>stale</em> gezählt</td>
+</tr>
+<tr>
+<td>Abweichende Parameterwerte</td>
+<td>Kanalname und Limits übernehmen die Werte</td>
+</tr>
+</tbody>
+</table>
+<p>Zusätzlich geprüft: keine Zeilenumbrüche in der Ausgabe (eine Zeile, auch bei
+schmaler Konsole), kein XML-Prolog, reines ASCII ohne BOM, keine
+PowerShell-7-only-Syntax – das Skript läuft damit auch unter Windows
+PowerShell 5.1 auf der Probe.</p>
+<hr />
+<p><small>Automatisch übernommen aus <a href="https://github.com/adblocker-1/entra-Health-Check-PRTG/blob/main/README.md"><code>entra-Health-Check-PRTG/README.md</code></a> · Stand: 12.09.2026</small></p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Zurück zum Seitenanfang
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Fußzeile" >
+        
+          
+          <a href="../Sophos-Central-PRTG/SECURITY/" class="md-footer__link md-footer__link--prev" aria-label="Zurück: Sicherheit">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Zurück
+              </span>
+              <div class="md-ellipsis">
+                Sicherheit
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../HyperVReplicaHealth-PRTG/" class="md-footer__link md-footer__link--next" aria-label="Weiter: HyperVReplicaHealth-PRTG">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Weiter
+              </span>
+              <div class="md-ellipsis">
+                HyperVReplicaHealth-PRTG
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/adblocker-1" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.top", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
