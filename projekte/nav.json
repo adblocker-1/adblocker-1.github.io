@@ -1,0 +1,1868 @@
+[
+  {
+    "PRTG-Sensoren": [
+      {
+        "Veeam-backup-PRTG": [
+          "projekte/Veeam-backup-PRTG/index.md",
+          {
+            "Sicherheit": "projekte/Veeam-backup-PRTG/SECURITY.md"
+          }
+        ]
+      },
+      {
+        "Veeam-Backup365-PRTG": [
+          "projekte/Veeam-Backup365-PRTG/index.md"
+        ]
+      },
+      {
+        "Cove-Data-Protection-PRTG": [
+          "projekte/Cove-Data-Protection-PRTG/index.md"
+        ]
+      },
+      {
+        "MailStore-PRTG": [
+          "projekte/MailStore-PRTG/index.md"
+        ]
+      },
+      {
+        "Sophos-Central-PRTG": [
+          "projekte/Sophos-Central-PRTG/index.md",
+          {
+            "Sicherheit": "projekte/Sophos-Central-PRTG/SECURITY.md"
+          }
+        ]
+      },
+      {
+        "entra-Health-Check-PRTG": [
+          "projekte/entra-Health-Check-PRTG/index.md"
+        ]
+      },
+      {
+        "HyperVReplicaHealth-PRTG": [
+          "projekte/HyperVReplicaHealth-PRTG/index.md"
+        ]
+      },
+      {
+        "UnifiController-PRTG": [
+          "projekte/UnifiController-PRTG/index.md",
+          {
+            "Changelog": "projekte/UnifiController-PRTG/CHANGELOG.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Admin-Tools": [
+      {
+        "Sophos-api-device-migration": [
+          "projekte/Sophos-api-device-migration/index.md",
+          {
+            "Changelog": "projekte/Sophos-api-device-migration/CHANGELOG.md"
+          }
+        ]
+      },
+      {
+        "Sophos-Firewall-API-Documentation": [
+          "projekte/Sophos-Firewall-API-Documentation/index.md",
+          {
+            "Changelog": "projekte/Sophos-Firewall-API-Documentation/CHANGELOG.md"
+          }
+        ]
+      },
+      {
+        "WipeOS": [
+          "projekte/WipeOS/index.md",
+          {
+            "LICENSE-NOTE": "projekte/WipeOS/buildroot/package/nwipe/LICENSE-NOTE.md"
+          },
+          {
+            "Fonts for the PDF report": "projekte/WipeOS/gui/fonts/index.md"
+          },
+          {
+            "Translations": "projekte/WipeOS/gui/i18n/index.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Nebenprojekte": [
+      {
+        "FreeStream": [
+          "projekte/FreeStream/index.md",
+          {
+            "Release Notes": [
+              {
+                "v0.41.1": "projekte/FreeStream/packaging/release-notes/v0.41.1.md"
+              },
+              {
+                "v0.41.0": "projekte/FreeStream/packaging/release-notes/v0.41.0.md"
+              },
+              {
+                "v0.40.3": "projekte/FreeStream/packaging/release-notes/v0.40.3.md"
+              },
+              {
+                "v0.40.2": "projekte/FreeStream/packaging/release-notes/v0.40.2.md"
+              },
+              {
+                "v0.40.1": "projekte/FreeStream/packaging/release-notes/v0.40.1.md"
+              },
+              {
+                "v0.40.0": "projekte/FreeStream/packaging/release-notes/v0.40.0.md"
+              },
+              {
+                "v0.39.1": "projekte/FreeStream/packaging/release-notes/v0.39.1.md"
+              },
+              {
+                "v0.39.0": "projekte/FreeStream/packaging/release-notes/v0.39.0.md"
+              },
+              {
+                "v0.38.0": "projekte/FreeStream/packaging/release-notes/v0.38.0.md"
+              },
+              {
+                "v0.37.0": "projekte/FreeStream/packaging/release-notes/v0.37.0.md"
+              },
+              {
+                "v0.36.1": "projekte/FreeStream/packaging/release-notes/v0.36.1.md"
+              },
+              {
+                "v0.36.0": "projekte/FreeStream/packaging/release-notes/v0.36.0.md"
+              },
+              {
+                "v0.35.1": "projekte/FreeStream/packaging/release-notes/v0.35.1.md"
+              },
+              {
+                "v0.35.0": "projekte/FreeStream/packaging/release-notes/v0.35.0.md"
+              },
+              {
+                "v0.34.1": "projekte/FreeStream/packaging/release-notes/v0.34.1.md"
+              },
+              {
+                "v0.34.0": "projekte/FreeStream/packaging/release-notes/v0.34.0.md"
+              },
+              {
+                "v0.33.1": "projekte/FreeStream/packaging/release-notes/v0.33.1.md"
+              },
+              {
+                "v0.33.0": "projekte/FreeStream/packaging/release-notes/v0.33.0.md"
+              },
+              {
+                "v0.32.1": "projekte/FreeStream/packaging/release-notes/v0.32.1.md"
+              },
+              {
+                "v0.32.0": "projekte/FreeStream/packaging/release-notes/v0.32.0.md"
+              },
+              {
+                "v0.31.1": "projekte/FreeStream/packaging/release-notes/v0.31.1.md"
+              },
+              {
+                "v0.31.0": "projekte/FreeStream/packaging/release-notes/v0.31.0.md"
+              },
+              {
+                "v0.30.0": "projekte/FreeStream/packaging/release-notes/v0.30.0.md"
+              },
+              {
+                "v0.29.6": "projekte/FreeStream/packaging/release-notes/v0.29.6.md"
+              },
+              {
+                "v0.29.5": "projekte/FreeStream/packaging/release-notes/v0.29.5.md"
+              },
+              {
+                "v0.29.4": "projekte/FreeStream/packaging/release-notes/v0.29.4.md"
+              },
+              {
+                "v0.29.3": "projekte/FreeStream/packaging/release-notes/v0.29.3.md"
+              },
+              {
+                "v0.29.2": "projekte/FreeStream/packaging/release-notes/v0.29.2.md"
+              },
+              {
+                "v0.29.1": "projekte/FreeStream/packaging/release-notes/v0.29.1.md"
+              },
+              {
+                "v0.29.0": "projekte/FreeStream/packaging/release-notes/v0.29.0.md"
+              },
+              {
+                "v0.28.1": "projekte/FreeStream/packaging/release-notes/v0.28.1.md"
+              },
+              {
+                "v0.28.0": "projekte/FreeStream/packaging/release-notes/v0.28.0.md"
+              },
+              {
+                "v0.27.1": "projekte/FreeStream/packaging/release-notes/v0.27.1.md"
+              },
+              {
+                "v0.27.0": "projekte/FreeStream/packaging/release-notes/v0.27.0.md"
+              },
+              {
+                "v0.26.0": "projekte/FreeStream/packaging/release-notes/v0.26.0.md"
+              },
+              {
+                "v0.25.4": "projekte/FreeStream/packaging/release-notes/v0.25.4.md"
+              },
+              {
+                "v0.25.3": "projekte/FreeStream/packaging/release-notes/v0.25.3.md"
+              },
+              {
+                "v0.25.2": "projekte/FreeStream/packaging/release-notes/v0.25.2.md"
+              },
+              {
+                "v0.25.1": "projekte/FreeStream/packaging/release-notes/v0.25.1.md"
+              },
+              {
+                "v0.25.0": "projekte/FreeStream/packaging/release-notes/v0.25.0.md"
+              },
+              {
+                "v0.24.0": "projekte/FreeStream/packaging/release-notes/v0.24.0.md"
+              },
+              {
+                "v0.23.0": "projekte/FreeStream/packaging/release-notes/v0.23.0.md"
+              },
+              {
+                "v0.22.1": "projekte/FreeStream/packaging/release-notes/v0.22.1.md"
+              },
+              {
+                "v0.22.0": "projekte/FreeStream/packaging/release-notes/v0.22.0.md"
+              },
+              {
+                "v0.21.0": "projekte/FreeStream/packaging/release-notes/v0.21.0.md"
+              },
+              {
+                "v0.20.0": "projekte/FreeStream/packaging/release-notes/v0.20.0.md"
+              },
+              {
+                "v0.19.0": "projekte/FreeStream/packaging/release-notes/v0.19.0.md"
+              },
+              {
+                "v0.18.0": "projekte/FreeStream/packaging/release-notes/v0.18.0.md"
+              },
+              {
+                "v0.17.0": "projekte/FreeStream/packaging/release-notes/v0.17.0.md"
+              },
+              {
+                "v0.16.0": "projekte/FreeStream/packaging/release-notes/v0.16.0.md"
+              },
+              {
+                "v0.15.0": "projekte/FreeStream/packaging/release-notes/v0.15.0.md"
+              },
+              {
+                "v0.14.0": "projekte/FreeStream/packaging/release-notes/v0.14.0.md"
+              },
+              {
+                "v0.13.0": "projekte/FreeStream/packaging/release-notes/v0.13.0.md"
+              },
+              {
+                "v0.12.0": "projekte/FreeStream/packaging/release-notes/v0.12.0.md"
+              },
+              {
+                "v0.11.0": "projekte/FreeStream/packaging/release-notes/v0.11.0.md"
+              },
+              {
+                "v0.10.0": "projekte/FreeStream/packaging/release-notes/v0.10.0.md"
+              },
+              {
+                "v0.9.0": "projekte/FreeStream/packaging/release-notes/v0.9.0.md"
+              },
+              {
+                "v0.8.0": "projekte/FreeStream/packaging/release-notes/v0.8.0.md"
+              },
+              {
+                "v0.7.0": "projekte/FreeStream/packaging/release-notes/v0.7.0.md"
+              },
+              {
+                "v0.6.0": "projekte/FreeStream/packaging/release-notes/v0.6.0.md"
+              }
+            ]
+          },
+          {
+            "FreeStream in Rust": "projekte/FreeStream/rust/index.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Weitere Projekte": [
+      {
+        "Kumo_Royale": [
+          "projekte/Kumo_Royale/index.md",
+          {
+            "Agents": [
+              {
+                "accessibility-specialist": "projekte/Kumo_Royale/.claude/agents/accessibility-specialist.md"
+              },
+              {
+                "ai-programmer": "projekte/Kumo_Royale/.claude/agents/ai-programmer.md"
+              },
+              {
+                "analytics-engineer": "projekte/Kumo_Royale/.claude/agents/analytics-engineer.md"
+              },
+              {
+                "art-director": "projekte/Kumo_Royale/.claude/agents/art-director.md"
+              },
+              {
+                "audio-director": "projekte/Kumo_Royale/.claude/agents/audio-director.md"
+              },
+              {
+                "community-manager": "projekte/Kumo_Royale/.claude/agents/community-manager.md"
+              },
+              {
+                "creative-director": "projekte/Kumo_Royale/.claude/agents/creative-director.md"
+              },
+              {
+                "devops-engineer": "projekte/Kumo_Royale/.claude/agents/devops-engineer.md"
+              },
+              {
+                "economy-designer": "projekte/Kumo_Royale/.claude/agents/economy-designer.md"
+              },
+              {
+                "engine-programmer": "projekte/Kumo_Royale/.claude/agents/engine-programmer.md"
+              },
+              {
+                "game-designer": "projekte/Kumo_Royale/.claude/agents/game-designer.md"
+              },
+              {
+                "gameplay-programmer": "projekte/Kumo_Royale/.claude/agents/gameplay-programmer.md"
+              },
+              {
+                "godot-csharp-specialist": "projekte/Kumo_Royale/.claude/agents/godot-csharp-specialist.md"
+              },
+              {
+                "godot-gdextension-specialist": "projekte/Kumo_Royale/.claude/agents/godot-gdextension-specialist.md"
+              },
+              {
+                "godot-gdscript-specialist": "projekte/Kumo_Royale/.claude/agents/godot-gdscript-specialist.md"
+              },
+              {
+                "godot-shader-specialist": "projekte/Kumo_Royale/.claude/agents/godot-shader-specialist.md"
+              },
+              {
+                "godot-specialist": "projekte/Kumo_Royale/.claude/agents/godot-specialist.md"
+              },
+              {
+                "lead-programmer": "projekte/Kumo_Royale/.claude/agents/lead-programmer.md"
+              },
+              {
+                "level-designer": "projekte/Kumo_Royale/.claude/agents/level-designer.md"
+              },
+              {
+                "live-ops-designer": "projekte/Kumo_Royale/.claude/agents/live-ops-designer.md"
+              },
+              {
+                "localization-lead": "projekte/Kumo_Royale/.claude/agents/localization-lead.md"
+              },
+              {
+                "narrative-director": "projekte/Kumo_Royale/.claude/agents/narrative-director.md"
+              },
+              {
+                "network-programmer": "projekte/Kumo_Royale/.claude/agents/network-programmer.md"
+              },
+              {
+                "performance-analyst": "projekte/Kumo_Royale/.claude/agents/performance-analyst.md"
+              },
+              {
+                "producer": "projekte/Kumo_Royale/.claude/agents/producer.md"
+              },
+              {
+                "prototyper": "projekte/Kumo_Royale/.claude/agents/prototyper.md"
+              },
+              {
+                "qa-lead": "projekte/Kumo_Royale/.claude/agents/qa-lead.md"
+              },
+              {
+                "qa-tester": "projekte/Kumo_Royale/.claude/agents/qa-tester.md"
+              },
+              {
+                "release-manager": "projekte/Kumo_Royale/.claude/agents/release-manager.md"
+              },
+              {
+                "security-engineer": "projekte/Kumo_Royale/.claude/agents/security-engineer.md"
+              },
+              {
+                "sound-designer": "projekte/Kumo_Royale/.claude/agents/sound-designer.md"
+              },
+              {
+                "systems-designer": "projekte/Kumo_Royale/.claude/agents/systems-designer.md"
+              },
+              {
+                "technical-artist": "projekte/Kumo_Royale/.claude/agents/technical-artist.md"
+              },
+              {
+                "technical-director": "projekte/Kumo_Royale/.claude/agents/technical-director.md"
+              },
+              {
+                "tools-programmer": "projekte/Kumo_Royale/.claude/agents/tools-programmer.md"
+              },
+              {
+                "ue-blueprint-specialist": "projekte/Kumo_Royale/.claude/agents/ue-blueprint-specialist.md"
+              },
+              {
+                "ue-gas-specialist": "projekte/Kumo_Royale/.claude/agents/ue-gas-specialist.md"
+              },
+              {
+                "ue-replication-specialist": "projekte/Kumo_Royale/.claude/agents/ue-replication-specialist.md"
+              },
+              {
+                "ue-umg-specialist": "projekte/Kumo_Royale/.claude/agents/ue-umg-specialist.md"
+              },
+              {
+                "ui-programmer": "projekte/Kumo_Royale/.claude/agents/ui-programmer.md"
+              },
+              {
+                "unity-addressables-specialist": "projekte/Kumo_Royale/.claude/agents/unity-addressables-specialist.md"
+              },
+              {
+                "unity-dots-specialist": "projekte/Kumo_Royale/.claude/agents/unity-dots-specialist.md"
+              },
+              {
+                "unity-shader-specialist": "projekte/Kumo_Royale/.claude/agents/unity-shader-specialist.md"
+              },
+              {
+                "unity-specialist": "projekte/Kumo_Royale/.claude/agents/unity-specialist.md"
+              },
+              {
+                "unity-ui-specialist": "projekte/Kumo_Royale/.claude/agents/unity-ui-specialist.md"
+              },
+              {
+                "unreal-specialist": "projekte/Kumo_Royale/.claude/agents/unreal-specialist.md"
+              },
+              {
+                "ux-designer": "projekte/Kumo_Royale/.claude/agents/ux-designer.md"
+              },
+              {
+                "world-builder": "projekte/Kumo_Royale/.claude/agents/world-builder.md"
+              },
+              {
+                "writer": "projekte/Kumo_Royale/.claude/agents/writer.md"
+              }
+            ]
+          },
+          {
+            "Docs": [
+              {
+                "Agent Roster": "projekte/Kumo_Royale/.claude/docs/agent-roster.md"
+              },
+              {
+                "Agent Teams (experimental — opt-in)": "projekte/Kumo_Royale/.claude/docs/agent-teams.md"
+              },
+              {
+                "Automation Modes — Shared Skill Pattern": "projekte/Kumo_Royale/.claude/docs/automation-modes.md"
+              },
+              {
+                "CLAUDE.local.md Template": "projekte/Kumo_Royale/.claude/docs/CLAUDE-local-template.md"
+              },
+              {
+                "Code Root Resolution": "projekte/Kumo_Royale/.claude/docs/code-root-resolution.md"
+              },
+              {
+                "Coding Standards": "projekte/Kumo_Royale/.claude/docs/coding-standards.md"
+              },
+              {
+                "Config Resolution": "projekte/Kumo_Royale/.claude/docs/config-resolution.md"
+              },
+              {
+                "Context Management": "projekte/Kumo_Royale/.claude/docs/context-management.md"
+              },
+              {
+                "Agent Coordination Rules": "projekte/Kumo_Royale/.claude/docs/coordination-rules.md"
+              },
+              {
+                "Director Gates — Shared Review Pattern": "projekte/Kumo_Royale/.claude/docs/director-gates.md"
+              },
+              {
+                "Directory Structure": "projekte/Kumo_Royale/.claude/docs/directory-structure.md"
+              },
+              {
+                "project.yaml — Effects Map": "projekte/Kumo_Royale/.claude/docs/effects-map.md"
+              },
+              {
+                "Error Recovery Protocol": "projekte/Kumo_Royale/.claude/docs/error-recovery-protocol.md"
+              },
+              {
+                "Active Hooks": "projekte/Kumo_Royale/.claude/docs/hooks-reference.md"
+              },
+              {
+                "Model Tier Assignment": "projekte/Kumo_Royale/.claude/docs/model-tiers.md"
+              },
+              {
+                "Game Studio Agent Architecture -- Quick Start Guide": "projekte/Kumo_Royale/.claude/docs/quick-start.md"
+              },
+              {
+                "Path-Specific Rules": "projekte/Kumo_Royale/.claude/docs/rules-reference.md"
+              },
+              {
+                "Run and Observe": "projekte/Kumo_Royale/.claude/docs/run-and-observe.md"
+              },
+              {
+                "Settings Guidance — which value to recommend, and when": "projekte/Kumo_Royale/.claude/docs/settings-guidance.md"
+              },
+              {
+                "settings.local.json Template": "projekte/Kumo_Royale/.claude/docs/settings-local-template.md"
+              },
+              {
+                "Setup Requirements": "projekte/Kumo_Royale/.claude/docs/setup-requirements.md"
+              },
+              {
+                "Share your game": "projekte/Kumo_Royale/.claude/docs/share-link.md"
+              },
+              {
+                "Available Skills (Slash Commands)": "projekte/Kumo_Royale/.claude/docs/skills-reference.md"
+              },
+              {
+                "Technical Preferences": "projekte/Kumo_Royale/.claude/docs/technical-preferences.md"
+              },
+              {
+                "Workflow Modes — Shared Skill Pattern": "projekte/Kumo_Royale/.claude/docs/workflow-modes.md"
+              }
+            ]
+          },
+          {
+            "Director Gates": [
+              {
+                "AD-ART-BIBLE — Art Bible Sign-Off": "projekte/Kumo_Royale/.claude/docs/director-gates/ad-art-bible.md"
+              },
+              {
+                "AD-CONCEPT-VISUAL — Visual Identity Anchor": "projekte/Kumo_Royale/.claude/docs/director-gates/ad-concept-visual.md"
+              },
+              {
+                "AD-PHASE-GATE — Visual Readiness at Phase Transition": "projekte/Kumo_Royale/.claude/docs/director-gates/ad-phase-gate.md"
+              },
+              {
+                "AD-VISUAL — Art Director Visual Consistency Review": "projekte/Kumo_Royale/.claude/docs/director-gates/ad-visual.md"
+              },
+              {
+                "CD-GDD-ALIGN — GDD Pillar Alignment Check": "projekte/Kumo_Royale/.claude/docs/director-gates/cd-gdd-align.md"
+              },
+              {
+                "CD-NARRATIVE — Narrative Consistency Check": "projekte/Kumo_Royale/.claude/docs/director-gates/cd-narrative.md"
+              },
+              {
+                "CD-PHASE-GATE — Creative Readiness at Phase Transition": "projekte/Kumo_Royale/.claude/docs/director-gates/cd-phase-gate.md"
+              },
+              {
+                "CD-PILLARS — Pillar Stress Test": "projekte/Kumo_Royale/.claude/docs/director-gates/cd-pillars.md"
+              },
+              {
+                "CD-PLAYTEST — Player Experience Validation": "projekte/Kumo_Royale/.claude/docs/director-gates/cd-playtest.md"
+              },
+              {
+                "CD-SYSTEMS — Systems Decomposition Vision Check": "projekte/Kumo_Royale/.claude/docs/director-gates/cd-systems.md"
+              },
+              {
+                "LP-CODE-REVIEW — Lead Programmer Code Review": "projekte/Kumo_Royale/.claude/docs/director-gates/lp-code-review.md"
+              },
+              {
+                "LP-FEASIBILITY — Lead Programmer Implementation Feasibility": "projekte/Kumo_Royale/.claude/docs/director-gates/lp-feasibility.md"
+              },
+              {
+                "ND-CONSISTENCY — Narrative Director Consistency Check": "projekte/Kumo_Royale/.claude/docs/director-gates/nd-consistency.md"
+              },
+              {
+                "PR-EPIC — Epic Structure Feasibility Review": "projekte/Kumo_Royale/.claude/docs/director-gates/pr-epic.md"
+              },
+              {
+                "PR-MILESTONE — Milestone Risk Assessment": "projekte/Kumo_Royale/.claude/docs/director-gates/pr-milestone.md"
+              },
+              {
+                "PR-PHASE-GATE — Production Readiness at Phase Transition": "projekte/Kumo_Royale/.claude/docs/director-gates/pr-phase-gate.md"
+              },
+              {
+                "PR-SCOPE — Scope and Timeline Validation": "projekte/Kumo_Royale/.claude/docs/director-gates/pr-scope.md"
+              },
+              {
+                "PR-SPRINT — Sprint Feasibility Review": "projekte/Kumo_Royale/.claude/docs/director-gates/pr-sprint.md"
+              },
+              {
+                "QL-STORY-READY — QA Lead Story Readiness Check": "projekte/Kumo_Royale/.claude/docs/director-gates/ql-story-ready.md"
+              },
+              {
+                "QL-TEST-COVERAGE — QA Lead Test Coverage Review": "projekte/Kumo_Royale/.claude/docs/director-gates/ql-test-coverage.md"
+              },
+              {
+                "TD-ADR — Architecture Decision Review": "projekte/Kumo_Royale/.claude/docs/director-gates/td-adr.md"
+              },
+              {
+                "TD-ARCHITECTURE — Architecture Sign-Off": "projekte/Kumo_Royale/.claude/docs/director-gates/td-architecture.md"
+              },
+              {
+                "TD-CHANGE-IMPACT — Design Change Impact Review": "projekte/Kumo_Royale/.claude/docs/director-gates/td-change-impact.md"
+              },
+              {
+                "TD-ENGINE-RISK — Engine Version Risk Review": "projekte/Kumo_Royale/.claude/docs/director-gates/td-engine-risk.md"
+              },
+              {
+                "TD-FEASIBILITY — Technical Feasibility Assessment": "projekte/Kumo_Royale/.claude/docs/director-gates/td-feasibility.md"
+              },
+              {
+                "TD-MANIFEST — Control Manifest Review": "projekte/Kumo_Royale/.claude/docs/director-gates/td-manifest.md"
+              },
+              {
+                "TD-PHASE-GATE — Technical Readiness at Phase Transition": "projekte/Kumo_Royale/.claude/docs/director-gates/td-phase-gate.md"
+              },
+              {
+                "TD-SYSTEM-BOUNDARY — System Boundary Architecture Review": "projekte/Kumo_Royale/.claude/docs/director-gates/td-system-boundary.md"
+              }
+            ]
+          },
+          {
+            "Hooks Reference": [
+              {
+                "Hook Input/Output Schemas": "projekte/Kumo_Royale/.claude/docs/hooks-reference/hook-input-schemas.md"
+              },
+              {
+                "Hook: post-merge-asset-validation": "projekte/Kumo_Royale/.claude/docs/hooks-reference/post-merge-asset-validation.md"
+              },
+              {
+                "Hook: post-sprint-retrospective": "projekte/Kumo_Royale/.claude/docs/hooks-reference/post-sprint-retrospective.md"
+              },
+              {
+                "Hook: pre-commit-code-quality": "projekte/Kumo_Royale/.claude/docs/hooks-reference/pre-commit-code-quality.md"
+              },
+              {
+                "Hook: pre-commit-design-check": "projekte/Kumo_Royale/.claude/docs/hooks-reference/pre-commit-design-check.md"
+              },
+              {
+                "Hook: pre-push-test-gate": "projekte/Kumo_Royale/.claude/docs/hooks-reference/pre-push-test-gate.md"
+              }
+            ]
+          },
+          {
+            "Templates": [
+              {
+                "Accessibility Requirements": "projekte/Kumo_Royale/.claude/docs/templates/accessibility-requirements.md"
+              },
+              {
+                "Adoption Plan": "projekte/Kumo_Royale/.claude/docs/templates/adoption-plan.md"
+              },
+              {
+                "adoption-summary": "projekte/Kumo_Royale/.claude/docs/templates/adoption-summary.md"
+              },
+              {
+                "ADR-[NNNN]: [Title]": "projekte/Kumo_Royale/.claude/docs/templates/architecture-decision-record.md"
+              },
+              {
+                "ADR: [Decision Name]": "projekte/Kumo_Royale/.claude/docs/templates/architecture-doc-from-code.md"
+              },
+              {
+                "Architecture Traceability Index": "projekte/Kumo_Royale/.claude/docs/templates/architecture-traceability.md"
+              },
+              {
+                "Art Bible: [Game Title]": "projekte/Kumo_Royale/.claude/docs/templates/art-bible.md"
+              },
+              {
+                "bug-closure-record": "projekte/Kumo_Royale/.claude/docs/templates/bug-closure-record.md"
+              },
+              {
+                "Bug Report": "projekte/Kumo_Royale/.claude/docs/templates/bug-report.md"
+              },
+              {
+                "certification-console": "projekte/Kumo_Royale/.claude/docs/templates/certification-console.md"
+              },
+              {
+                "certification-itch": "projekte/Kumo_Royale/.claude/docs/templates/certification-itch.md"
+              },
+              {
+                "certification-none": "projekte/Kumo_Royale/.claude/docs/templates/certification-none.md"
+              },
+              {
+                "certification-steam": "projekte/Kumo_Royale/.claude/docs/templates/certification-steam.md"
+              },
+              {
+                "certification-unknown": "projekte/Kumo_Royale/.claude/docs/templates/certification-unknown.md"
+              },
+              {
+                "Internal Changelog: [Version]": "projekte/Kumo_Royale/.claude/docs/templates/changelog-internal.md"
+              },
+              {
+                "What is New in [Version]": "projekte/Kumo_Royale/.claude/docs/templates/changelog-template.md"
+              },
+              {
+                "[Prototype Name] — Concept Document": "projekte/Kumo_Royale/.claude/docs/templates/concept-doc-from-prototype.md"
+              },
+              {
+                "[System Name] — Design Document": "projekte/Kumo_Royale/.claude/docs/templates/design-doc-from-implementation.md"
+              },
+              {
+                "Difficulty Curve: [Game Title]": "projekte/Kumo_Royale/.claude/docs/templates/difficulty-curve.md"
+              },
+              {
+                "Economy Model: [System Name]": "projekte/Kumo_Royale/.claude/docs/templates/economy-model.md"
+              },
+              {
+                "Faction Design: [Faction Name]": "projekte/Kumo_Royale/.claude/docs/templates/faction-design.md"
+              },
+              {
+                "Game Brief: [Working Title]": "projekte/Kumo_Royale/.claude/docs/templates/game-brief.md"
+              },
+              {
+                "Game Concept: [Working Title]": "projekte/Kumo_Royale/.claude/docs/templates/game-concept.md"
+              },
+              {
+                "[System Name]": "projekte/Kumo_Royale/.claude/docs/templates/game-design-document.md"
+              },
+              {
+                "Game Pillars: [Game Title]": "projekte/Kumo_Royale/.claude/docs/templates/game-pillars.md"
+              },
+              {
+                "help-escalation": "projekte/Kumo_Royale/.claude/docs/templates/help-escalation.md"
+              },
+              {
+                "help-where-you-are": "projekte/Kumo_Royale/.claude/docs/templates/help-where-you-are.md"
+              },
+              {
+                "help-where-you-are-minimal": "projekte/Kumo_Royale/.claude/docs/templates/help-where-you-are-minimal.md"
+              },
+              {
+                "HUD Design": "projekte/Kumo_Royale/.claude/docs/templates/hud-design.md"
+              },
+              {
+                "Incident Response: [Incident Title]": "projekte/Kumo_Royale/.claude/docs/templates/incident-response.md"
+              },
+              {
+                "Interaction Pattern Library": "projekte/Kumo_Royale/.claude/docs/templates/interaction-pattern-library.md"
+              },
+              {
+                "Launch Checklist: [Game Title]": "projekte/Kumo_Royale/.claude/docs/templates/launch-checklist.md"
+              },
+              {
+                "Level: [Level Name]": "projekte/Kumo_Royale/.claude/docs/templates/level-design-document.md"
+              },
+              {
+                "Milestone: [Name]": "projekte/Kumo_Royale/.claude/docs/templates/milestone-definition.md"
+              },
+              {
+                "Character: [Name]": "projekte/Kumo_Royale/.claude/docs/templates/narrative-character-sheet.md"
+              },
+              {
+                "Patch [Version] — [Title]": "projekte/Kumo_Royale/.claude/docs/templates/patch-notes-brief.md"
+              },
+              {
+                "patch-notes-commentary": "projekte/Kumo_Royale/.claude/docs/templates/patch-notes-commentary.md"
+              },
+              {
+                "Game Pitch: [Title]": "projekte/Kumo_Royale/.claude/docs/templates/pitch-document.md"
+              },
+              {
+                "Player Journey Map: [Game Title]": "projekte/Kumo_Royale/.claude/docs/templates/player-journey.md"
+              },
+              {
+                "Post-Mortem: [Milestone/Project Name]": "projekte/Kumo_Royale/.claude/docs/templates/post-mortem.md"
+              },
+              {
+                "Project Stage Analysis": "projekte/Kumo_Royale/.claude/docs/templates/project-stage-report.md"
+              },
+              {
+                "Concept Prototype Report: [Concept Name]": "projekte/Kumo_Royale/.claude/docs/templates/prototype-report.md"
+              },
+              {
+                "Quick Design Spec: [Title]": "projekte/Kumo_Royale/.claude/docs/templates/quick-design-change.md"
+              },
+              {
+                "Quick Design Spec: [Title]": "projekte/Kumo_Royale/.claude/docs/templates/quick-design-new-system.md"
+              },
+              {
+                "Quick Design Spec: [Title]": "projekte/Kumo_Royale/.claude/docs/templates/quick-design-tuning.md"
+              },
+              {
+                "release-checklist-template": "projekte/Kumo_Royale/.claude/docs/templates/release-checklist-template.md"
+              },
+              {
+                "Patch [Version] — [Title]": "projekte/Kumo_Royale/.claude/docs/templates/release-notes.md"
+              },
+              {
+                "Platform Requirements": "projekte/Kumo_Royale/.claude/docs/templates/release-platform-requirements.md"
+              },
+              {
+                "Risk: [Short Title]": "projekte/Kumo_Royale/.claude/docs/templates/risk-register-entry.md"
+              },
+              {
+                "Active Session State — [project or branch]": "projekte/Kumo_Royale/.claude/docs/templates/session-state.md"
+              },
+              {
+                "Skill Contract Template": "projekte/Kumo_Royale/.claude/docs/templates/SKILL-CONTRACT-TEMPLATE.md"
+              },
+              {
+                "Soak Test Protocol": "projekte/Kumo_Royale/.claude/docs/templates/soak-test-protocol.md"
+              },
+              {
+                "Sound Bible: [Project Name]": "projekte/Kumo_Royale/.claude/docs/templates/sound-bible.md"
+              },
+              {
+                "Sprint [N] — [Start Date] to [End Date]": "projekte/Kumo_Royale/.claude/docs/templates/sprint-plan.md"
+              },
+              {
+                "Your Path": "projekte/Kumo_Royale/.claude/docs/templates/start-paths.md"
+              },
+              {
+                "Story [NNN]: [title]": "projekte/Kumo_Royale/.claude/docs/templates/story.md"
+              },
+              {
+                "Systems Index: [Game Title]": "projekte/Kumo_Royale/.claude/docs/templates/systems-index.md"
+              },
+              {
+                "Technical Design: [System Name]": "projekte/Kumo_Royale/.claude/docs/templates/technical-design-document.md"
+              },
+              {
+                "Test Evidence: [Story Title]": "projekte/Kumo_Royale/.claude/docs/templates/test-evidence.md"
+              },
+              {
+                "QA Plan: [Sprint/Feature Name]": "projekte/Kumo_Royale/.claude/docs/templates/test-plan.md"
+              },
+              {
+                "UX Spec: [Screen/Flow Name]": "projekte/Kumo_Royale/.claude/docs/templates/ux-spec.md"
+              },
+              {
+                "Vertical Slice Report: [Concept Name]": "projekte/Kumo_Royale/.claude/docs/templates/vertical-slice-report.md"
+              }
+            ]
+          },
+          {
+            "Guidance": [
+              {
+                "Accessibility Requirements Template — Authoring Guidance": "projekte/Kumo_Royale/.claude/docs/templates/guidance/accessibility-requirements-guide.md"
+              },
+              {
+                "Game Design Document Template — Authoring Guidance": "projekte/Kumo_Royale/.claude/docs/templates/guidance/game-design-document-guide.md"
+              },
+              {
+                "HUD Design Template — Authoring Guidance": "projekte/Kumo_Royale/.claude/docs/templates/guidance/hud-design-guide.md"
+              },
+              {
+                "Interaction Pattern Library — Guidance Index": "projekte/Kumo_Royale/.claude/docs/templates/guidance/interaction-pattern-library-guide.md"
+              },
+              {
+                "interaction-pattern-library-guide-game-specific": "projekte/Kumo_Royale/.claude/docs/templates/guidance/interaction-pattern-library-guide-game-specific.md"
+              },
+              {
+                "interaction-pattern-library-guide-navigation-feedback": "projekte/Kumo_Royale/.claude/docs/templates/guidance/interaction-pattern-library-guide-navigation-feedback.md"
+              },
+              {
+                "interaction-pattern-library-guide-standard-controls": "projekte/Kumo_Royale/.claude/docs/templates/guidance/interaction-pattern-library-guide-standard-controls.md"
+              },
+              {
+                "UX Specification Template — Authoring Guidance": "projekte/Kumo_Royale/.claude/docs/templates/guidance/ux-spec-guide.md"
+              }
+            ]
+          },
+          {
+            "Engine table": "projekte/Kumo_Royale/.claude/engines/index.md"
+          },
+          {
+            "Web scaffold": "projekte/Kumo_Royale/.claude/engines/web/index.md"
+          },
+          {
+            "Genres": [
+              {
+                "Art direction: one written for each game": "projekte/Kumo_Royale/.claude/genres/art-direction.md"
+              },
+              {
+                "Mashups: combine by system ownership": "projekte/Kumo_Royale/.claude/genres/mashups.md"
+              },
+              {
+                "Online play and other devices: what a one-shot builds": "projekte/Kumo_Royale/.claude/genres/online-and-devices.md"
+              },
+              {
+                "Sources": "projekte/Kumo_Royale/.claude/genres/sources.md"
+              }
+            ]
+          },
+          {
+            "Chipsets": [
+              {
+                "Chipset: action-adventure": "projekte/Kumo_Royale/.claude/genres/chipsets/action-adventure.md"
+              },
+              {
+                "Chipset: action-roguelite": "projekte/Kumo_Royale/.claude/genres/chipsets/action-roguelite.md"
+              },
+              {
+                "Chipset: action-rpg": "projekte/Kumo_Royale/.claude/genres/chipsets/action-rpg.md"
+              },
+              {
+                "Chipset: arcade-classic": "projekte/Kumo_Royale/.claude/genres/chipsets/arcade-classic.md"
+              },
+              {
+                "Chipset: arcade-sports": "projekte/Kumo_Royale/.claude/genres/chipsets/arcade-sports.md"
+              },
+              {
+                "Chipset: async-multiplayer": "projekte/Kumo_Royale/.claude/genres/chipsets/async-multiplayer.md"
+              },
+              {
+                "Chipset: auto-battler": "projekte/Kumo_Royale/.claude/genres/chipsets/auto-battler.md"
+              },
+              {
+                "Chipset: battle-royale": "projekte/Kumo_Royale/.claude/genres/chipsets/battle-royale.md"
+              },
+              {
+                "Chipset: beat-em-up": "projekte/Kumo_Royale/.claude/genres/chipsets/beat-em-up.md"
+              },
+              {
+                "Chipset: board-and-abstract": "projekte/Kumo_Royale/.claude/genres/chipsets/board-and-abstract.md"
+              },
+              {
+                "Chipset: card-battler": "projekte/Kumo_Royale/.claude/genres/chipsets/card-battler.md"
+              },
+              {
+                "Chipset: character-action": "projekte/Kumo_Royale/.claude/genres/chipsets/character-action.md"
+              },
+              {
+                "Chipset: city-builder": "projekte/Kumo_Royale/.claude/genres/chipsets/city-builder.md"
+              },
+              {
+                "Chipset: co-op": "projekte/Kumo_Royale/.claude/genres/chipsets/co-op.md"
+              },
+              {
+                "Chipset: colony-sim": "projekte/Kumo_Royale/.claude/genres/chipsets/colony-sim.md"
+              },
+              {
+                "Chipset: competitive-multiplayer": "projekte/Kumo_Royale/.claude/genres/chipsets/competitive-multiplayer.md"
+              },
+              {
+                "Chipset: cozy-cleanup": "projekte/Kumo_Royale/.claude/genres/chipsets/cozy-cleanup.md"
+              },
+              {
+                "Chipset: creature-collector": "projekte/Kumo_Royale/.claude/genres/chipsets/creature-collector.md"
+              },
+              {
+                "Chipset: detective": "projekte/Kumo_Royale/.claude/genres/chipsets/detective.md"
+              },
+              {
+                "Chipset: dungeon-crawler": "projekte/Kumo_Royale/.claude/genres/chipsets/dungeon-crawler.md"
+              },
+              {
+                "Chipset: endless-runner": "projekte/Kumo_Royale/.claude/genres/chipsets/endless-runner.md"
+              },
+              {
+                "Chipset: extraction": "projekte/Kumo_Royale/.claude/genres/chipsets/extraction.md"
+              },
+              {
+                "Chipset: factory-automation": "projekte/Kumo_Royale/.claude/genres/chipsets/factory-automation.md"
+              },
+              {
+                "Chipset: falling-block-puzzle": "projekte/Kumo_Royale/.claude/genres/chipsets/falling-block-puzzle.md"
+              },
+              {
+                "Chipset: farming-life-sim": "projekte/Kumo_Royale/.claude/genres/chipsets/farming-life-sim.md"
+              },
+              {
+                "Chipset: fighting": "projekte/Kumo_Royale/.claude/genres/chipsets/fighting.md"
+              },
+              {
+                "Chipset: first-person-shooter": "projekte/Kumo_Royale/.claude/genres/chipsets/first-person-shooter.md"
+              },
+              {
+                "Chipset: fishing": "projekte/Kumo_Royale/.claude/genres/chipsets/fishing.md"
+              },
+              {
+                "Chipset: flight": "projekte/Kumo_Royale/.claude/genres/chipsets/flight.md"
+              },
+              {
+                "Chipset: grid-puzzle": "projekte/Kumo_Royale/.claude/genres/chipsets/grid-puzzle.md"
+              },
+              {
+                "Chipset: hidden-object": "projekte/Kumo_Royale/.claude/genres/chipsets/hidden-object.md"
+              },
+              {
+                "Chipset: idle-incremental": "projekte/Kumo_Royale/.claude/genres/chipsets/idle-incremental.md"
+              },
+              {
+                "Chipset: level-maker": "projekte/Kumo_Royale/.claude/genres/chipsets/level-maker.md"
+              },
+              {
+                "Chipset: logic-puzzle": "projekte/Kumo_Royale/.claude/genres/chipsets/logic-puzzle.md"
+              },
+              {
+                "Chipset: management-tycoon": "projekte/Kumo_Royale/.claude/genres/chipsets/management-tycoon.md"
+              },
+              {
+                "Chipset: metroidvania": "projekte/Kumo_Royale/.claude/genres/chipsets/metroidvania.md"
+              },
+              {
+                "Chipset: mining": "projekte/Kumo_Royale/.claude/genres/chipsets/mining.md"
+              },
+              {
+                "Chipset: mmo": "projekte/Kumo_Royale/.claude/genres/chipsets/mmo.md"
+              },
+              {
+                "Chipset: moba": "projekte/Kumo_Royale/.claude/genres/chipsets/moba.md"
+              },
+              {
+                "Chipset: parkour": "projekte/Kumo_Royale/.claude/genres/chipsets/parkour.md"
+              },
+              {
+                "Chipset: party-game": "projekte/Kumo_Royale/.claude/genres/chipsets/party-game.md"
+              },
+              {
+                "Chipset: pet-raising": "projekte/Kumo_Royale/.claude/genres/chipsets/pet-raising.md"
+              },
+              {
+                "Chipset: physics-puzzle": "projekte/Kumo_Royale/.claude/genres/chipsets/physics-puzzle.md"
+              },
+              {
+                "Chipset: platformer": "projekte/Kumo_Royale/.claude/genres/chipsets/platformer.md"
+              },
+              {
+                "Chipset: point-and-click": "projekte/Kumo_Royale/.claude/genres/chipsets/point-and-click.md"
+              },
+              {
+                "Chipset: puzzle-platformer": "projekte/Kumo_Royale/.claude/genres/chipsets/puzzle-platformer.md"
+              },
+              {
+                "Chipset: racing": "projekte/Kumo_Royale/.claude/genres/chipsets/racing.md"
+              },
+              {
+                "Chipset: real-time-strategy": "projekte/Kumo_Royale/.claude/genres/chipsets/real-time-strategy.md"
+              },
+              {
+                "Chipset: rhythm": "projekte/Kumo_Royale/.claude/genres/chipsets/rhythm.md"
+              },
+              {
+                "Chipset: roguelike-deckbuilder": "projekte/Kumo_Royale/.claude/genres/chipsets/roguelike-deckbuilder.md"
+              },
+              {
+                "Chipset: sailing": "projekte/Kumo_Royale/.claude/genres/chipsets/sailing.md"
+              },
+              {
+                "Chipset: sandbox": "projekte/Kumo_Royale/.claude/genres/chipsets/sandbox.md"
+              },
+              {
+                "Chipset: shoot-em-up": "projekte/Kumo_Royale/.claude/genres/chipsets/shoot-em-up.md"
+              },
+              {
+                "Chipset: skate-and-surf": "projekte/Kumo_Royale/.claude/genres/chipsets/skate-and-surf.md"
+              },
+              {
+                "Chipset: soulslike": "projekte/Kumo_Royale/.claude/genres/chipsets/soulslike.md"
+              },
+              {
+                "Chipset: stealth": "projekte/Kumo_Royale/.claude/genres/chipsets/stealth.md"
+              },
+              {
+                "Chipset: survival-crafting": "projekte/Kumo_Royale/.claude/genres/chipsets/survival-crafting.md"
+              },
+              {
+                "Chipset: survival-horror": "projekte/Kumo_Royale/.claude/genres/chipsets/survival-horror.md"
+              },
+              {
+                "Chipset: survivors-like": "projekte/Kumo_Royale/.claude/genres/chipsets/survivors-like.md"
+              },
+              {
+                "Chipset: tactical-rpg": "projekte/Kumo_Royale/.claude/genres/chipsets/tactical-rpg.md"
+              },
+              {
+                "Chipset: tower-defense": "projekte/Kumo_Royale/.claude/genres/chipsets/tower-defense.md"
+              },
+              {
+                "Chipset: traditional-roguelike": "projekte/Kumo_Royale/.claude/genres/chipsets/traditional-roguelike.md"
+              },
+              {
+                "Chipset: trivia-quiz": "projekte/Kumo_Royale/.claude/genres/chipsets/trivia-quiz.md"
+              },
+              {
+                "Chipset: turn-based-jrpg": "projekte/Kumo_Royale/.claude/genres/chipsets/turn-based-jrpg.md"
+              },
+              {
+                "Chipset: turn-based-strategy": "projekte/Kumo_Royale/.claude/genres/chipsets/turn-based-strategy.md"
+              },
+              {
+                "Chipset: twin-stick-shooter": "projekte/Kumo_Royale/.claude/genres/chipsets/twin-stick-shooter.md"
+              },
+              {
+                "Chipset: visual-novel": "projekte/Kumo_Royale/.claude/genres/chipsets/visual-novel.md"
+              },
+              {
+                "Chipset: walking-sim": "projekte/Kumo_Royale/.claude/genres/chipsets/walking-sim.md"
+              },
+              {
+                "Chipset: word-game": "projekte/Kumo_Royale/.claude/genres/chipsets/word-game.md"
+              }
+            ]
+          },
+          {
+            "Rules": [
+              {
+                "Agent Memory Rules": "projekte/Kumo_Royale/.claude/rules/agent-memory.md"
+              },
+              {
+                "AI Code Rules": "projekte/Kumo_Royale/.claude/rules/ai-code.md"
+              },
+              {
+                "Data File Rules": "projekte/Kumo_Royale/.claude/rules/data-files.md"
+              },
+              {
+                "Design Document Rules": "projekte/Kumo_Royale/.claude/rules/design-docs.md"
+              },
+              {
+                "Engine Code Rules": "projekte/Kumo_Royale/.claude/rules/engine-code.md"
+              },
+              {
+                "Gameplay Code Rules": "projekte/Kumo_Royale/.claude/rules/gameplay-code.md"
+              },
+              {
+                "Narrative Rules": "projekte/Kumo_Royale/.claude/rules/narrative.md"
+              },
+              {
+                "Network Code Rules": "projekte/Kumo_Royale/.claude/rules/network-code.md"
+              },
+              {
+                "Prototype Code Standards": "projekte/Kumo_Royale/.claude/rules/prototype-code.md"
+              },
+              {
+                "Scene and Asset File Rules": "projekte/Kumo_Royale/.claude/rules/scene-files.md"
+              },
+              {
+                "Shader Code Standards": "projekte/Kumo_Royale/.claude/rules/shader-code.md"
+              },
+              {
+                "Skill and Gate Authoring": "projekte/Kumo_Royale/.claude/rules/skill-authoring.md"
+              },
+              {
+                "Test Standards": "projekte/Kumo_Royale/.claude/rules/test-standards.md"
+              },
+              {
+                "UI Code Rules": "projekte/Kumo_Royale/.claude/rules/ui-code.md"
+              }
+            ]
+          },
+          {
+            "Adopt — Brownfield Template Adoption": "projekte/Kumo_Royale/.claude/skills/adopt/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/adopt — Phase 1: Detect Project State": "projekte/Kumo_Royale/.claude/skills/adopt/references/1-detect.md"
+              },
+              {
+                "/adopt — Phase 2: Format Audit": "projekte/Kumo_Royale/.claude/skills/adopt/references/2-format-audit.md"
+              },
+              {
+                "/adopt — Phase 3: Classify and Prioritise Gaps": "projekte/Kumo_Royale/.claude/skills/adopt/references/3-classify.md"
+              },
+              {
+                "/adopt — Phase 4: Build the Migration Plan": "projekte/Kumo_Royale/.claude/skills/adopt/references/4-migration-plan.md"
+              },
+              {
+                "/adopt — Phase 5: Present Summary and Ask to Write": "projekte/Kumo_Royale/.claude/skills/adopt/references/5-summary.md"
+              },
+              {
+                "/adopt — Phases 6 and 6b: Write the Adoption Plan and Report Review Mode": "projekte/Kumo_Royale/.claude/skills/adopt/references/6-write.md"
+              },
+              {
+                "/adopt — Phase 7: Offer First Action": "projekte/Kumo_Royale/.claude/skills/adopt/references/7-first-action.md"
+              }
+            ]
+          },
+          {
+            "Architecture Decision": [
+              {
+                "/architecture-decision — Handoff Contract": "projekte/Kumo_Royale/.claude/skills/architecture-decision/CONTRACT.md"
+              },
+              {
+                "Architecture Decision": "projekte/Kumo_Royale/.claude/skills/architecture-decision/SKILL.md"
+              }
+            ]
+          },
+          {
+            "References": [
+              {
+                "/architecture-decision — Acceptance Mode": "projekte/Kumo_Royale/.claude/skills/architecture-decision/references/0-accept.md"
+              },
+              {
+                "/architecture-decision — Retrofit Mode": "projekte/Kumo_Royale/.claude/skills/architecture-decision/references/0-retrofit.md"
+              },
+              {
+                "/architecture-decision — Step 1: Load Engine Context": "projekte/Kumo_Royale/.claude/skills/architecture-decision/references/1-engine-context.md"
+              },
+              {
+                "/architecture-decision — Steps 3a and 3b: Gather Context": "projekte/Kumo_Royale/.claude/skills/architecture-decision/references/3-gather-context.md"
+              },
+              {
+                "/architecture-decision — Step 4: Guide the Decision Collaboratively": "projekte/Kumo_Royale/.claude/skills/architecture-decision/references/4-decide.md"
+              },
+              {
+                "/architecture-decision — Step 5: Generate the ADR": "projekte/Kumo_Royale/.claude/skills/architecture-decision/references/5-generate.md"
+              }
+            ]
+          },
+          {
+            "Architecture Review": "projekte/Kumo_Royale/.claude/skills/architecture-review/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/architecture-review — Phase 1: Load Everything": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/1-load.md"
+              },
+              {
+                "/architecture-review — Phase 2: Extract Technical Requirements": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/2-extract-requirements.md"
+              },
+              {
+                "/architecture-review — Phases 3 and 3b: Traceability Matrix and Story Linkage": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/3-traceability.md"
+              },
+              {
+                "/architecture-review — Phase 4: Cross-ADR Conflict Detection": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/4-conflicts.md"
+              },
+              {
+                "/architecture-review — Phases 5 and 5b: Engine Cross-Check and Design Revision Flags": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/5-engine.md"
+              },
+              {
+                "/architecture-review — Phase 6: Architecture Document Coverage": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/6-document-coverage.md"
+              },
+              {
+                "/architecture-review — Phase 7: Output the Review Report": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/7-report.md"
+              },
+              {
+                "/architecture-review — Phase 8: Write and Update Traceability Index": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/8-write.md"
+              },
+              {
+                "/architecture-review — Phase 9: Handoff": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/9-handoff.md"
+              },
+              {
+                "Lens: the engine specialist's second look (Phase 5)": "projekte/Kumo_Royale/.claude/skills/architecture-review/references/lens-engine.md"
+              }
+            ]
+          },
+          {
+            "Art Bible": "projekte/Kumo_Royale/.claude/skills/art-bible/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "Lens: art direction": "projekte/Kumo_Royale/.claude/skills/art-bible/references/lens-art-director.md"
+              },
+              {
+                "Lens: technical art (Section 8 only)": "projekte/Kumo_Royale/.claude/skills/art-bible/references/lens-technical-artist.md"
+              },
+              {
+                "Lens: UX (Section 7 only)": "projekte/Kumo_Royale/.claude/skills/art-bible/references/lens-ux-designer.md"
+              }
+            ]
+          },
+          {
+            "Read-only diagnostic skill — no specialist agent delegation needed": "projekte/Kumo_Royale/.claude/skills/asset-audit/SKILL.md"
+          },
+          {
+            "Asset Spec": "projekte/Kumo_Royale/.claude/skills/asset-spec/SKILL.md"
+          },
+          {
+            "Balance Check": "projekte/Kumo_Royale/.claude/skills/balance-check/SKILL.md"
+          },
+          {
+            "Brainstorm": "projekte/Kumo_Royale/.claude/skills/brainstorm/SKILL.md"
+          },
+          {
+            "Full concept flow (workflow: standard or full)": "projekte/Kumo_Royale/.claude/skills/brainstorm/references/full-concept.md"
+          },
+          {
+            "Bug Report": "projekte/Kumo_Royale/.claude/skills/bug-report/SKILL.md"
+          },
+          {
+            "Bug Triage": "projekte/Kumo_Royale/.claude/skills/bug-triage/SKILL.md"
+          },
+          {
+            "/changelog — old name of /write-changelog": "projekte/Kumo_Royale/.claude/skills/changelog/SKILL.md"
+          },
+          {
+            "Code Review": "projekte/Kumo_Royale/.claude/skills/code-review/SKILL.md"
+          },
+          {
+            "Lens: engine review by file type (Phase 7)": "projekte/Kumo_Royale/.claude/skills/code-review/references/lens-engine.md"
+          },
+          {
+            "Consistency Check": "projekte/Kumo_Royale/.claude/skills/consistency-check/SKILL.md"
+          },
+          {
+            "Content Audit": "projekte/Kumo_Royale/.claude/skills/content-audit/SKILL.md"
+          },
+          {
+            "Create Architecture": "projekte/Kumo_Royale/.claude/skills/create-architecture/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/create-architecture — Phase 0: Load All Context": "projekte/Kumo_Royale/.claude/skills/create-architecture/references/0-load-context.md"
+              },
+              {
+                "/create-architecture — Phase 1: System Layer Mapping": "projekte/Kumo_Royale/.claude/skills/create-architecture/references/1-layers.md"
+              },
+              {
+                "/create-architecture — Phase 2: Module Ownership Map": "projekte/Kumo_Royale/.claude/skills/create-architecture/references/2-module-ownership.md"
+              },
+              {
+                "/create-architecture — Phase 3: Data Flow": "projekte/Kumo_Royale/.claude/skills/create-architecture/references/3-data-flow.md"
+              },
+              {
+                "/create-architecture — Phase 4: API Boundaries": "projekte/Kumo_Royale/.claude/skills/create-architecture/references/4-api-boundaries.md"
+              },
+              {
+                "/create-architecture — Phase 5: ADR Audit and Traceability Check": "projekte/Kumo_Royale/.claude/skills/create-architecture/references/5-adr-audit.md"
+              },
+              {
+                "/create-architecture — Phase 6: Missing ADR List": "projekte/Kumo_Royale/.claude/skills/create-architecture/references/6-missing-adrs.md"
+              },
+              {
+                "/create-architecture — Phases 7 and 7b: Write and Sign-Off": "projekte/Kumo_Royale/.claude/skills/create-architecture/references/7-write.md"
+              },
+              {
+                "/create-architecture — Phase 8: Handoff": "projekte/Kumo_Royale/.claude/skills/create-architecture/references/8-handoff.md"
+              }
+            ]
+          },
+          {
+            "Create Control Manifest": "projekte/Kumo_Royale/.claude/skills/create-control-manifest/SKILL.md"
+          },
+          {
+            "Create Epics": [
+              {
+                "/create-epics — Handoff Contract": "projekte/Kumo_Royale/.claude/skills/create-epics/CONTRACT.md"
+              },
+              {
+                "Create Epics": "projekte/Kumo_Royale/.claude/skills/create-epics/SKILL.md"
+              }
+            ]
+          },
+          {
+            "Phase 4: Producer review (PR-EPIC)": "projekte/Kumo_Royale/.claude/skills/create-epics/references/pr-epic-gate.md"
+          },
+          {
+            "Create Stories": [
+              {
+                "/create-stories — Handoff Contract": "projekte/Kumo_Royale/.claude/skills/create-stories/CONTRACT.md"
+              },
+              {
+                "Create Stories": "projekte/Kumo_Royale/.claude/skills/create-stories/SKILL.md"
+              }
+            ]
+          },
+          {
+            "Phase 5: QA lead review (QL-STORY-READY)": "projekte/Kumo_Royale/.claude/skills/create-stories/references/qa-lead-gate.md"
+          },
+          {
+            "Cut": "projekte/Kumo_Royale/.claude/skills/cut/SKILL.md"
+          },
+          {
+            "Day-One Patch": "projekte/Kumo_Royale/.claude/skills/day-one-patch/SKILL.md"
+          },
+          {
+            "Design Review": "projekte/Kumo_Royale/.claude/skills/design-review/SKILL.md"
+          },
+          {
+            "Design System": "projekte/Kumo_Royale/.claude/skills/design-system/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/design-system — Phase 1: Parse Arguments & Validate": "projekte/Kumo_Royale/.claude/skills/design-system/references/1-parse-arguments.md"
+              },
+              {
+                "/design-system — Phase 2: Gather Context": "projekte/Kumo_Royale/.claude/skills/design-system/references/2-gather-context.md"
+              },
+              {
+                "/design-system — Phase 3: Create File Skeleton": "projekte/Kumo_Royale/.claude/skills/design-system/references/3-file-skeleton.md"
+              },
+              {
+                "/design-system — Phase 4: Section-by-Section Design": "projekte/Kumo_Royale/.claude/skills/design-system/references/4-section-design.md"
+              },
+              {
+                "/design-system — Phase 5: Post-Design Validation": "projekte/Kumo_Royale/.claude/skills/design-system/references/5-post-design.md"
+              },
+              {
+                "Lens: creative direction (Section B and CD-GDD-ALIGN)": "projekte/Kumo_Royale/.claude/skills/design-system/references/lens-creative-director.md"
+              },
+              {
+                "Lens: QA (Section H)": "projekte/Kumo_Royale/.claude/skills/design-system/references/lens-qa-lead.md"
+              },
+              {
+                "Lenses: the routing-table specialists (Section C, Visual/Audio)": "projekte/Kumo_Royale/.claude/skills/design-system/references/lens-specialists.md"
+              },
+              {
+                "Lens: systems design (Sections D, E, G)": "projekte/Kumo_Royale/.claude/skills/design-system/references/lens-systems-designer.md"
+              }
+            ]
+          },
+          {
+            "Dev Story": [
+              {
+                "/dev-story — Handoff Contract": "projekte/Kumo_Royale/.claude/skills/dev-story/CONTRACT.md"
+              },
+              {
+                "Dev Story": "projekte/Kumo_Royale/.claude/skills/dev-story/SKILL.md"
+              }
+            ]
+          },
+          {
+            "References": [
+              {
+                "Phase 6: Parse check and capture on Unity and Unreal": "projekte/Kumo_Royale/.claude/skills/dev-story/references/engine-checks.md"
+              },
+              {
+                "Phase 2: When the ADR or the manifest changed after the story was written": "projekte/Kumo_Royale/.claude/skills/dev-story/references/version-mismatch.md"
+              }
+            ]
+          },
+          {
+            "Estimate": "projekte/Kumo_Royale/.claude/skills/estimate/SKILL.md"
+          },
+          {
+            "Gate Check": [
+              {
+                "/gate-check — Handoff Contract": "projekte/Kumo_Royale/.claude/skills/gate-check/CONTRACT.md"
+              },
+              {
+                "Phase Gate Validation": "projekte/Kumo_Royale/.claude/skills/gate-check/SKILL.md"
+              }
+            ]
+          },
+          {
+            "References": [
+              {
+                "/gate-check — Section 2b: Workflow Tier Adjustment": "projekte/Kumo_Royale/.claude/skills/gate-check/references/2b-workflow-tier.md"
+              },
+              {
+                "/gate-check — Section 3: Run the Gate Check": "projekte/Kumo_Royale/.claude/skills/gate-check/references/3-run-gate-check.md"
+              },
+              {
+                "/gate-check — Sections 4 and 4b: Assessment and Director Panel": "projekte/Kumo_Royale/.claude/skills/gate-check/references/4-assessment.md"
+              },
+              {
+                "/gate-check — Sections 5 and 5a: Verdict and Chain-of-Verification": "projekte/Kumo_Royale/.claude/skills/gate-check/references/5-verdict.md"
+              },
+              {
+                "/gate-check — Section 6: Update Stage on PASS": "projekte/Kumo_Royale/.claude/skills/gate-check/references/6-update-stage.md"
+              },
+              {
+                "/gate-check — Sections 7 and 8: Next Step and Follow-Up": "projekte/Kumo_Royale/.claude/skills/gate-check/references/7-next-steps.md"
+              },
+              {
+                "Gate: Production → Polish": "projekte/Kumo_Royale/.claude/skills/gate-check/references/gate-polish.md"
+              },
+              {
+                "Gate: Technical Setup → Pre-Production": "projekte/Kumo_Royale/.claude/skills/gate-check/references/gate-pre-production.md"
+              },
+              {
+                "Gate: Pre-Production → Production": "projekte/Kumo_Royale/.claude/skills/gate-check/references/gate-production.md"
+              },
+              {
+                "Gate: Polish → Release": "projekte/Kumo_Royale/.claude/skills/gate-check/references/gate-release.md"
+              },
+              {
+                "Gate: Concept → Systems Design": "projekte/Kumo_Royale/.claude/skills/gate-check/references/gate-systems-design.md"
+              },
+              {
+                "Gate: Systems Design → Technical Setup": "projekte/Kumo_Royale/.claude/skills/gate-check/references/gate-technical-setup.md"
+              }
+            ]
+          },
+          {
+            "/help — old name of /next-step": "projekte/Kumo_Royale/.claude/skills/help/SKILL.md"
+          },
+          {
+            "Hotfix": "projekte/Kumo_Royale/.claude/skills/hotfix/SKILL.md"
+          },
+          {
+            "Launch Checklist": "projekte/Kumo_Royale/.claude/skills/launch-checklist/SKILL.md"
+          },
+          {
+            "Localization Pipeline": "projekte/Kumo_Royale/.claude/skills/localize/SKILL.md"
+          },
+          {
+            "Map Systems": "projekte/Kumo_Royale/.claude/skills/map-systems/SKILL.md"
+          },
+          {
+            "Milestone Review": "projekte/Kumo_Royale/.claude/skills/milestone-review/SKILL.md"
+          },
+          {
+            "Next Step — What Do I Do Next?": "projekte/Kumo_Royale/.claude/skills/next-step/SKILL.md"
+          },
+          {
+            "Onboard": "projekte/Kumo_Royale/.claude/skills/onboard/SKILL.md"
+          },
+          {
+            "Patch Notes": "projekte/Kumo_Royale/.claude/skills/patch-notes/SKILL.md"
+          },
+          {
+            "Performance Profile": "projekte/Kumo_Royale/.claude/skills/perf-profile/SKILL.md"
+          },
+          {
+            "Playtest Report": "projekte/Kumo_Royale/.claude/skills/playtest-report/SKILL.md"
+          },
+          {
+            "/project-settings — view or change project config": "projekte/Kumo_Royale/.claude/skills/project-settings/SKILL.md"
+          },
+          {
+            "Read-only diagnostic skill — no specialist agent delegation needed": "projekte/Kumo_Royale/.claude/skills/project-stage-detect/SKILL.md"
+          },
+          {
+            "Propagate Design Change": "projekte/Kumo_Royale/.claude/skills/propagate-design-change/SKILL.md"
+          },
+          {
+            "Prototype": "projekte/Kumo_Royale/.claude/skills/prototype/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/prototype — Phase 1: Define the Question": "projekte/Kumo_Royale/.claude/skills/prototype/references/1-question.md"
+              },
+              {
+                "/prototype — Phase 2: Load Concept Context": "projekte/Kumo_Royale/.claude/skills/prototype/references/2-load-context.md"
+              },
+              {
+                "/prototype — Phase 3: Choose the Prototype Path": "projekte/Kumo_Royale/.claude/skills/prototype/references/3-choose-path.md"
+              },
+              {
+                "/prototype — Phase 4: Plan the Prototype": "projekte/Kumo_Royale/.claude/skills/prototype/references/4-plan.md"
+              },
+              {
+                "/prototype — Phase 5: Implement": "projekte/Kumo_Royale/.claude/skills/prototype/references/5-implement.md"
+              },
+              {
+                "/prototype — Phase 6: Playtest Debrief": "projekte/Kumo_Royale/.claude/skills/prototype/references/6-debrief.md"
+              },
+              {
+                "/prototype — Phase 7: Generate Prototype Report": "projekte/Kumo_Royale/.claude/skills/prototype/references/7-report.md"
+              },
+              {
+                "/prototype — Phase 8: Creative Director Review": "projekte/Kumo_Royale/.claude/skills/prototype/references/8-cd-review.md"
+              },
+              {
+                "/prototype — Phase 9: Summary and Next Steps": "projekte/Kumo_Royale/.claude/skills/prototype/references/9-summary.md"
+              },
+              {
+                "/prototype — One-shot 0: Bring it in": "projekte/Kumo_Royale/.claude/skills/prototype/references/one-shot-0-door.md"
+              },
+              {
+                "/prototype — One-shot 1: The questions and the brief": "projekte/Kumo_Royale/.claude/skills/prototype/references/one-shot-1-card.md"
+              },
+              {
+                "/prototype — One-shot 2: The build": "projekte/Kumo_Royale/.claude/skills/prototype/references/one-shot-2-build.md"
+              },
+              {
+                "/prototype — One-shot 2c: The small check": "projekte/Kumo_Royale/.claude/skills/prototype/references/one-shot-2c-self-check.md"
+              },
+              {
+                "/prototype — One-shot 3: Hand over": "projekte/Kumo_Royale/.claude/skills/prototype/references/one-shot-3-handover.md"
+              },
+              {
+                "/prototype — One-shot 4: Change it": "projekte/Kumo_Royale/.claude/skills/prototype/references/one-shot-4-change.md"
+              },
+              {
+                "/prototype — One-shot 5: Grow it": "projekte/Kumo_Royale/.claude/skills/prototype/references/one-shot-5-grow.md"
+              },
+              {
+                "/prototype — The one-shot's files": "projekte/Kumo_Royale/.claude/skills/prototype/references/one-shot-files.md"
+              },
+              {
+                "/prototype — Spike Mode": "projekte/Kumo_Royale/.claude/skills/prototype/references/spike-mode.md"
+              }
+            ]
+          },
+          {
+            "QA Plan": "projekte/Kumo_Royale/.claude/skills/qa-plan/SKILL.md"
+          },
+          {
+            "Quick Design": "projekte/Kumo_Royale/.claude/skills/quick-design/SKILL.md"
+          },
+          {
+            "Regression Suite": "projekte/Kumo_Royale/.claude/skills/regression-suite/SKILL.md"
+          },
+          {
+            "Release Checklist": "projekte/Kumo_Royale/.claude/skills/release-checklist/SKILL.md"
+          },
+          {
+            "Retrospective": "projekte/Kumo_Royale/.claude/skills/retrospective/SKILL.md"
+          },
+          {
+            "Read-only diagnostic skill — no specialist agent delegation needed": "projekte/Kumo_Royale/.claude/skills/reverse-document/SKILL.md"
+          },
+          {
+            "/reverse-document — brief: from a game": "projekte/Kumo_Royale/.claude/skills/reverse-document/references/from-a-game.md"
+          },
+          {
+            "Review All GDDs": "projekte/Kumo_Royale/.claude/skills/review-all-gdds/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/review-all-gdds — Phase 1: Load Everything": "projekte/Kumo_Royale/.claude/skills/review-all-gdds/references/1-load.md"
+              },
+              {
+                "/review-all-gdds — Phase 2: Cross-GDD Consistency": "projekte/Kumo_Royale/.claude/skills/review-all-gdds/references/2-consistency.md"
+              },
+              {
+                "/review-all-gdds — Phase 3: Game Design Holism": "projekte/Kumo_Royale/.claude/skills/review-all-gdds/references/3-design-holism.md"
+              },
+              {
+                "/review-all-gdds — Phase 4: Cross-System Scenario Walkthrough": "projekte/Kumo_Royale/.claude/skills/review-all-gdds/references/4-scenarios.md"
+              },
+              {
+                "/review-all-gdds — Phase 5: Output the Review Report": "projekte/Kumo_Royale/.claude/skills/review-all-gdds/references/5-report.md"
+              },
+              {
+                "/review-all-gdds — Phase 6: Write Report and Flag GDDs": "projekte/Kumo_Royale/.claude/skills/review-all-gdds/references/6-write.md"
+              },
+              {
+                "/review-all-gdds — Phase 7: Handoff": "projekte/Kumo_Royale/.claude/skills/review-all-gdds/references/7-handoff.md"
+              }
+            ]
+          },
+          {
+            "Scope Check": "projekte/Kumo_Royale/.claude/skills/scope-check/SKILL.md"
+          },
+          {
+            "Security Audit": "projekte/Kumo_Royale/.claude/skills/security-audit/SKILL.md"
+          },
+          {
+            "/settings — old name of /project-settings": "projekte/Kumo_Royale/.claude/skills/settings/SKILL.md"
+          },
+          {
+            "Engine Setup": "projekte/Kumo_Royale/.claude/skills/setup-engine/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/setup-engine — Section 11: Upgrade Subcommand": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/11-upgrade.md"
+              },
+              {
+                "/setup-engine — Section 12: Output Summary": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/12-output-summary.md"
+              },
+              {
+                "/setup-engine — Section 2: Guided Mode": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/2-guided-mode.md"
+              },
+              {
+                "/setup-engine — Section 3: Look Up Current Version": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/3-version.md"
+              },
+              {
+                "/setup-engine — Section 4: Update CLAUDE.md Technology Stack": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/4-claude-md-stack.md"
+              },
+              {
+                "/setup-engine — Section 5: Populate Technical Preferences": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/5-technical-preferences.md"
+              },
+              {
+                "/setup-engine — Section 5.5: Populate project.yaml": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/5.5-project-yaml.md"
+              },
+              {
+                "/setup-engine — Section 6: Determine Knowledge Gap": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/6-knowledge-gap.md"
+              },
+              {
+                "/setup-engine — Section 7: Populate Engine Reference Docs": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/7-reference-docs.md"
+              },
+              {
+                "/setup-engine — Section 7.5: Scaffold the Engine Project": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/7.5-scaffold.md"
+              },
+              {
+                "/setup-engine — Sections 8 and 8.5: Verify and Read Back": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/8-verify.md"
+              },
+              {
+                "Godot Language Configuration — setup-engine reference": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/godot-language-config.md"
+              },
+              {
+                "/setup-engine — Web (a browser game: Vite and TypeScript)": "projekte/Kumo_Royale/.claude/skills/setup-engine/references/web.md"
+              }
+            ]
+          },
+          {
+            "Skill Improve": "projekte/Kumo_Royale/.claude/skills/skill-improve/SKILL.md"
+          },
+          {
+            "Skill Test": "projekte/Kumo_Royale/.claude/skills/skill-test/SKILL.md"
+          },
+          {
+            "Smoke Check": "projekte/Kumo_Royale/.claude/skills/smoke-check/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/smoke-check — Phase 1: Detect Test Setup": "projekte/Kumo_Royale/.claude/skills/smoke-check/references/1-detect-setup.md"
+              },
+              {
+                "/smoke-check — Phase 2: Run Automated Tests": "projekte/Kumo_Royale/.claude/skills/smoke-check/references/2-run-tests.md"
+              },
+              {
+                "/smoke-check — Phase 3: Check Test Coverage": "projekte/Kumo_Royale/.claude/skills/smoke-check/references/3-coverage.md"
+              },
+              {
+                "/smoke-check — Phase 4: Run Manual Smoke Checks": "projekte/Kumo_Royale/.claude/skills/smoke-check/references/4-manual-checks.md"
+              },
+              {
+                "/smoke-check — Phase 5: Generate Report": "projekte/Kumo_Royale/.claude/skills/smoke-check/references/5-report.md"
+              },
+              {
+                "/smoke-check — Phase 6: Write and Gate": "projekte/Kumo_Royale/.claude/skills/smoke-check/references/6-write-gate.md"
+              }
+            ]
+          },
+          {
+            "Soak Test": "projekte/Kumo_Royale/.claude/skills/soak-test/SKILL.md"
+          },
+          {
+            "Sprint Plan": "projekte/Kumo_Royale/.claude/skills/sprint-plan/SKILL.md"
+          },
+          {
+            "Sprint Status": "projekte/Kumo_Royale/.claude/skills/sprint-status/SKILL.md"
+          },
+          {
+            "Guided Onboarding": "projekte/Kumo_Royale/.claude/skills/start/SKILL.md"
+          },
+          {
+            "Story Done": [
+              {
+                "/story-done — Handoff Contract": "projekte/Kumo_Royale/.claude/skills/story-done/CONTRACT.md"
+              },
+              {
+                "Story Done": "projekte/Kumo_Royale/.claude/skills/story-done/SKILL.md"
+              }
+            ]
+          },
+          {
+            "References": [
+              {
+                "Phase 6: Review gates at review mode full": "projekte/Kumo_Royale/.claude/skills/story-done/references/review-gates.md"
+              },
+              {
+                "Phase 8: The next story when a sprint plan exists": "projekte/Kumo_Royale/.claude/skills/story-done/references/sprint-next.md"
+              },
+              {
+                "Phase 7: Logging advisory deviations as tech debt": "projekte/Kumo_Royale/.claude/skills/story-done/references/tech-debt-row.md"
+              }
+            ]
+          },
+          {
+            "Story Readiness": [
+              {
+                "/story-readiness — Handoff Contract": "projekte/Kumo_Royale/.claude/skills/story-readiness/CONTRACT.md"
+              },
+              {
+                "Story Readiness": "projekte/Kumo_Royale/.claude/skills/story-readiness/SKILL.md"
+              }
+            ]
+          },
+          {
+            "Phase 5: QA lead review (QL-STORY-READY)": "projekte/Kumo_Royale/.claude/skills/story-readiness/references/qa-lead-gate.md"
+          },
+          {
+            "Team Audio": "projekte/Kumo_Royale/.claude/skills/team-audio/SKILL.md"
+          },
+          {
+            "Team Combat": "projekte/Kumo_Royale/.claude/skills/team-combat/SKILL.md"
+          },
+          {
+            "Team Level": "projekte/Kumo_Royale/.claude/skills/team-level/SKILL.md"
+          },
+          {
+            "Team Live Ops": "projekte/Kumo_Royale/.claude/skills/team-live-ops/SKILL.md"
+          },
+          {
+            "Team Narrative": "projekte/Kumo_Royale/.claude/skills/team-narrative/SKILL.md"
+          },
+          {
+            "Team Polish": "projekte/Kumo_Royale/.claude/skills/team-polish/SKILL.md"
+          },
+          {
+            "Team QA": "projekte/Kumo_Royale/.claude/skills/team-qa/SKILL.md"
+          },
+          {
+            "Team Release": "projekte/Kumo_Royale/.claude/skills/team-release/SKILL.md"
+          },
+          {
+            "Team UI": "projekte/Kumo_Royale/.claude/skills/team-ui/SKILL.md"
+          },
+          {
+            "Tech Debt": "projekte/Kumo_Royale/.claude/skills/tech-debt/SKILL.md"
+          },
+          {
+            "SKILL": "projekte/Kumo_Royale/.claude/skills/test-evidence-review/SKILL.md"
+          },
+          {
+            "Test Flakiness Detection": "projekte/Kumo_Royale/.claude/skills/test-flakiness/SKILL.md"
+          },
+          {
+            "Test Helpers": "projekte/Kumo_Royale/.claude/skills/test-helpers/SKILL.md"
+          },
+          {
+            "Test Setup": "projekte/Kumo_Royale/.claude/skills/test-setup/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/test-setup — Phase 1: Detect Engine and Existing State": "projekte/Kumo_Royale/.claude/skills/test-setup/references/1-detect.md"
+              },
+              {
+                "/test-setup — Phase 2: Present Plan": "projekte/Kumo_Royale/.claude/skills/test-setup/references/2-plan.md"
+              },
+              {
+                "/test-setup — Phase 3: Create Directory Structure": "projekte/Kumo_Royale/.claude/skills/test-setup/references/3-directories.md"
+              },
+              {
+                "/test-setup — Phase 4: Create CI/CD Workflow": "projekte/Kumo_Royale/.claude/skills/test-setup/references/4-ci.md"
+              },
+              {
+                "/test-setup — Phase 5: Create Smoke Test Seed": "projekte/Kumo_Royale/.claude/skills/test-setup/references/5-smoke-seed.md"
+              },
+              {
+                "/test-setup — Phase 6: Post-Setup Summary": "projekte/Kumo_Royale/.claude/skills/test-setup/references/6-summary.md"
+              }
+            ]
+          },
+          {
+            "UX Design": "projekte/Kumo_Royale/.claude/skills/ux-design/SKILL.md"
+          },
+          {
+            "References": [
+              {
+                "/ux-design — Sections 2 and 2b: Gather Context and Retrofit Detection": "projekte/Kumo_Royale/.claude/skills/ux-design/references/2-gather-context.md"
+              },
+              {
+                "/ux-design — Section 3: Create File Skeleton": "projekte/Kumo_Royale/.claude/skills/ux-design/references/3-file-skeleton.md"
+              },
+              {
+                "/ux-design — Section 4: Section-by-Section Authoring": "projekte/Kumo_Royale/.claude/skills/ux-design/references/4-authoring.md"
+              },
+              {
+                "/ux-design — Sections 5 and 6: Cross-Reference Check and Handoff": "projekte/Kumo_Royale/.claude/skills/ux-design/references/5-crossref-handoff.md"
+              },
+              {
+                "Section Guidance — HUD Design Mode": "projekte/Kumo_Royale/.claude/skills/ux-design/references/sections-hud.md"
+              },
+              {
+                "Section Guidance — Interaction Pattern Library Mode": "projekte/Kumo_Royale/.claude/skills/ux-design/references/sections-patterns.md"
+              },
+              {
+                "Section Guidance — UX Spec Mode": "projekte/Kumo_Royale/.claude/skills/ux-design/references/sections-ux-spec.md"
+              }
+            ]
+          },
+          {
+            "UX Review": "projekte/Kumo_Royale/.claude/skills/ux-review/SKILL.md"
+          },
+          {
+            "Vertical Slice": "projekte/Kumo_Royale/.claude/skills/vertical-slice/SKILL.md"
+          },
+          {
+            "Changelog": "projekte/Kumo_Royale/.claude/skills/write-changelog/SKILL.md"
+          },
+          {
+            "Balance-Check Kampf – 15.12.2026": "projekte/Kumo_Royale/design/balance/balance-check-combat-2026-12-15.md"
+          },
+          {
+            "Quick Design Spec: Größere, detailreichere Karte und 24 Spieler": "projekte/Kumo_Royale/design/quick-specs/grosse-karte-24-spieler-2026-12-15.md"
+          },
+          {
+            "Polish": [
+              {
+                "Leistungs- und Code-Bericht – 15.12.2026": "projekte/Kumo_Royale/production/polish/full-report-2026-12-15.md"
+              },
+              {
+                "Bericht: Größere Karte und 24 Spieler (2026-12-15)": "projekte/Kumo_Royale/production/polish/grosse-karte-report-2026-12-15.md"
+              }
+            ]
+          },
+          {
+            "Sicherheitsaudit Kumo Royale – 15.12.2026 (vollständig, mit Umsetzung)": "projekte/Kumo_Royale/production/security/security-audit-2026-12-15-full.md"
+          },
+          {
+            "Waffenmodelle bauen": "projekte/Kumo_Royale/scripts/weapons/index.md"
+          }
+        ]
+      }
+    ]
+  }
+]
